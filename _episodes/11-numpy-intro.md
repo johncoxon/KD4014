@@ -333,6 +333,17 @@ We can also use `np.printoptions`, which might work better. This is another _con
 with np.printoptions(precision=2, suppress=True):
     print(velocity_array)
 ~~~
+{: .language-python}
+
+~~~
+[ 0.    2.    4.    6.    8.01 10.01 12.01 14.01 16.01 18.01 20.01 22.01
+ 24.02 26.02 28.02 30.02 32.02 34.02 36.02 38.03 40.03 42.03 44.03 46.03
+ 48.03 50.03 52.04 54.04 56.04 58.04 60.04 62.04 64.04 66.04 68.05 70.05
+ 72.05 74.05 76.05 78.05 80.05 82.06 84.06 86.06 88.06 90.06 92.06 94.06
+ 96.07 98.07]
+~~~
+{: .output}
+
 
 > ## Creating two-dimensional Numpy arrays
 >
