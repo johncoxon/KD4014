@@ -39,7 +39,7 @@ Let's use option two.
 import numpy
 import matplotlib.pyplot as plt
 
-numpy.loadtxt("./data/transmittance_cleaned.csv")
+np.loadtxt("./data/transmittance_cleaned.csv")
 wavelengths = data[:,0]
 ITO_transmittance = data[:,1]
 CdS_transmittance = data[:,2]
@@ -109,7 +109,7 @@ import sys
 import numpy
 import matplotlib.pyplot as plt
 
-numpy.loadtxt(sys.argv[1])
+np.loadtxt(sys.argv[1])
 wavelengths = data[:,0]
 ITO_transmittance = data[:,1]
 CdS_transmittance = data[:,2]

@@ -143,15 +143,15 @@ GaAs_transmittance = data[:,3]
 > ~~~
 > import numpy
 >
-> A = numpy.array([[1,2,3], [4,5,6], [7, 8, 9]])
+> A = np.array([[1,2,3], [4,5,6], [7, 8, 9]])
 > print('A = ')
 > print(A)
 >
-> B = numpy.hstack([A, A])
+> B = np.hstack([A, A])
 > print('B = ')
 > print(B)
 >
-> C = numpy.vstack([A, A])
+> C = np.vstack([A, A])
 > print('C = ')
 > print(C)
 > ~~~
@@ -190,7 +190,7 @@ GaAs_transmittance = data[:,3]
 > > vector).
 > >
 > > ~~~
-> > D = numpy.hstack((A[:, :1], A[:, -1:]))
+> > D = np.hstack((A[:, :1], A[:, -1:]))
 > > print('D = ')
 > > print(D)
 > > ~~~
@@ -211,7 +211,7 @@ GaAs_transmittance = data[:,3]
 > > delete function to remove the second column of A.
 > >
 > > ~~~
-> > D = numpy.delete(A, 1, 1)
+> > D = np.delete(A, 1, 1)
 > > print('D = ')
 > > print(D)
 > > ~~~

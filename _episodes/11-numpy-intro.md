@@ -21,7 +21,7 @@ keypoints:
 - "An array is a central data structure of the NumPy library"
 - "Extra information about an array are stored as attributes"
 - "The `savetxt` function is used to write data to a file"
-- "`numpy.linspace` generates evenly spaced numbers over a given interval"
+- "`np.linspace` generates evenly spaced numbers over a given interval"
 - "The `enumerate` function allows us to have an automatic counter within a `for` loop"
 ---
 
@@ -50,25 +50,30 @@ import numpy
 
 > ## Scientists Dislike Typing
 >
-> We will always use the syntax `import numpy` to import NumPy.
+> We will always use the syntax `import numpy` to import np.
 > However, in order to save typing, it is
 > [often suggested](http://www.scipy.org/getting-started.html#an-example-script)
 > to make a shortcut like so: `import numpy as np`.
 > If you ever see Python code online using a NumPy function with `np`
 > (for example, `np.loadtxt(...)`), it's because they've used this shortcut.
 > When working with other people, it is important to agree on a convention of how common libraries
-> are imported.
+> are imported. We will use this convention throughout this notebook, so write:
 {: .callout}
+
+~~~
+import numpy as np
+~~~
+{: .language-python}
 
 
 ## The `loadtxt` function is used to read in .csv data
 
-To load the data file we can use the expression `numpy.loadtxt(...)`. This is a [function call]({{ page.root }}/reference/#function-call)
+To load the data file we can use the expression `np.loadtxt(...)`. This is a [function call]({{ page.root }}/reference/#function-call)
 that asks Python to run the [function]({{ page.root }}/reference/#function) `loadtxt` which
 belongs to the `numpy` library.
 
 ~~~
-numpy.loadtxt("./data/transmittance.csv",delimiter=",",skiprows=1)
+np.loadtxt("transmittance.csv", delimiter=",", skiprows=1)
 ~~~
 {: .language-python}
 
@@ -82,7 +87,7 @@ only a few rows and columns are shown
 Also note that, to save space, Python displays numbers as `1.` instead of `1.0`
 when there's nothing after the decimal point.
 
-`numpy.loadtxt` has three [arguments]({{ page.root }}/reference/#argument): the name of the file we want to read, the delimiter which separates data values in the file and the number of rows to skip when reading the file. The first row contains column names, and so we ask Numpy to skip this.
+`np.loadtxt` has three [arguments]({{ page.root }}/reference/#argument): the name of the file we want to read, the delimiter which separates data values in the file and the number of rows to skip when reading the file. The first row contains column names, and so we ask Numpy to skip this.
 
 
 ### What is the meaning of this data?
@@ -96,9 +101,10 @@ and the columns contain the data for different materials.
 To read in the column headings we can use Python:
 
 ~~~
-f = open("./data/transmittance.csv")
-header = f.readline()
-header
+with open("transmittance.csv") as f:
+    header = f.readline()
+
+print(header)
 ~~~
 {: .language-python}
 
@@ -107,15 +113,18 @@ header
 ~~~
 {: .output}
 
-Note that in the code below we are *not* using the Numpy library - just built-in Python functions.
-There are some rogue unicode characters that are a relic from the excel file that originally held this data.
+What does the `with` do? This is a _context manager_. In this case, it opens the file `transmittance.csv` as the object `f`, but only for the part that's indented below the `with` statement. The file is closed once we stop indenting our code. This means we don't have to worry about files staying open in RAM and slowing our computer down.
+
+Note that `open` and `readline` are *not* in the Numpy library - they are just built-in Python functions.
+There are some rogue unicode characters that are a relic from the Excel file that originally held this data.
 To remove these characters we can specify the `encoding` keyword - an internet search of `\ufeff` suggested this solution.
 The internet search bar is a useful friend when programming!
 
 ~~~
-f = open("./data/transmittance.csv", encoding='utf-8-sig')
-header = f.readline()
-header
+with open("transmittance.csv", encoding='utf-8-sig') as f:
+    header = f.readline()
+
+print(header)
 ~~~
 {: .language-python}
 
@@ -128,15 +137,15 @@ We can now see that the first heading corresponds to Wavelength, the second to I
 
 ## To save the data to memory we can assign it to a variable
 
-Note that our call to `numpy.loadtxt` read our file
+Note that our call to `np.loadtxt` read our file
 but didn't save the data in memory.
 To do that,
 we need to assign the array to a variable. Just as we can assign a single value to a variable, we
 can also assign an array of values to a variable using the same syntax.  Let's re-run
-`numpy.loadtxt` and save the returned data:
+`np.loadtxt` and save the returned data:
 
 ~~~
-numpy.loadtxt("./data/transmittance.csv",delimiter=",",skiprows=1)
+np.loadtxt("transmittance.csv", delimiter=",", skiprows=1)
 ~~~
 {: .language-python}
 
@@ -145,7 +154,7 @@ If we want to check that the data have been loaded,
 we can print the variable's value:
 
 ~~~
-data = numpy.loadtxt("./data/transmittance.csv",delimiter=",",skiprows=1)
+data = np.loadtxt("transmittance.csv", delimiter=",", skiprows=1)
 print(data)
 ~~~
 {: .language-python}
@@ -161,7 +170,7 @@ print(type(data))
 {: .language-python}
 
 ~~~
-<class 'numpy.ndarray'>
+<class 'np.ndarray'>
 ~~~
 {: .output}
 
@@ -231,16 +240,17 @@ they have the same part-and-whole relationship.
 If we want to save a file with clean header data (without the unicode) we can use the NumPy `savetxt` function:
 
 ~~~
-numpy.savetxt('./data/transmittance_cleaned.csv',data,header=header)
+np.savetxt("transmittance_cleaned.csv", data, header=header)
 ~~~
 {: .language-python}
 
 Now when we read this in we do not need to specify the unicode encoding, as the unicode is no longer there!
 
 ~~~
-f = open("./data/transmittance_cleaned.csv")
-header = f.readline()
-header
+with open("transmittance_cleaned.csv") as f:
+	header = f.readline()
+
+print(header)
 ~~~
 {: .language-python}
 
@@ -252,26 +262,26 @@ header
 Note that Numpy has inserted a `#` at the start of the header line to indicate that it is a comment and should be ignored. Numpy has also written the file without commas separating each data value. As a result, we can read in this cleaned data file with a single numpy argument:
 
 ~~~
-numpy.loadtxt("./data/transmittance.csv")
+np.loadtxt("transmittance.csv")
 ~~~
 {: .language-python}
 
-## Create an array for storing data yet-to-be-generated using `numpy.zeros`
+## Create an array for storing data yet-to-be-generated using `np.zeros`
 
 In the previous example we imported data from a file as a Numpy array. However it may be that we want to create a Numpy array which stores calculation data that is generated within the code itself.
 For example, we may want to calculate the velocity of a ball at 50 points in time between 0 and 10 seconds inclusive. First we create an empty Numpy array with the correct dimensions
 
 ~~~
-velocity_array = numpy.zeros(50) # empty array to hold calculated values
+velocity_array = np.zeros(50) # empty array to hold calculated values
 ~~~
 {: .language-python}
 
-## Use `numpy.linspace` to generate evenly spaced numbers over a given interval.
+## Use `np.linspace` to generate evenly spaced numbers over a given interval.
 
-To specify the times at which we take measurements of the ball speed we can use the `numpy.linspace` function. This will generate an array with 50 elements, each of which is evenly spaced between 0 and 10 (inclusive).
+To specify the times at which we take measurements of the ball speed we can use the `np.linspace` function. This will generate an array with 50 elements, each of which is evenly spaced between 0 and 10 (inclusive).
 
 ~~~
-times = numpy.linspace(0,10,50) # times between 0 and 10s
+times = np.linspace(0,10,50) # times between 0 and 10s
 ~~~
 {: .language-python}
 
@@ -302,21 +312,27 @@ We can use `enumerate` to index the velocity array as we iterate through the `fo
 from scipy.constants import g
 
 v_0 = 0.0    # Initial velocity in metres per second
-velocity_array = numpy.zeros(50)    # Empty array to hold calculated values
+velocity_array = np.zeros(50)    # Empty array to hold calculated values
 
 for index, time in enumerate(times): 
        velocity_array[index] = v_0 + g * time
 ~~~
 {: .language-python}
 
-Finally, we can use `numpy.around` to round the calculated velocities to 2 decimal places.
+Finally, we can use `np.around` to round the calculated velocities to 2 decimal places.
 
 ~~~
-numpy.around(velocity_list, decimals=2) 
+np.around(velocity_array, decimals=2) 
 ~~~
 {: .language-python}
 
 Although this approach generates the correct velocity values, we can use [Numpy operations] to write more readable code in fewer lines. This will be explored further in the following question.
+
+We can also use `np.printoptions`, which might work better. This is another _context manager_, which in this case changes the way NumPy prints arrays but only for the lines that are indented under the `with` statement.
+~~~
+with np.printoptions(precision=2, suppress=True):
+    print(velocity_array)
+~~~
 
 > ## Creating two-dimensional Numpy arrays
 >
@@ -332,9 +348,9 @@ Although this approach generates the correct velocity values, we can use [Numpy 
 > > import numpy
 > >
 > > g = 9.81 # acceleration due to gravity in m/s^2
-> > v_0_array = numpy.array([-10,0,10,20]) # starting velocities in m/s
-> > times = numpy.linspace(0,100,5000) # times between 0 and 10s
-> > velocity_array = numpy.zeros((4,5000)) # empty array to hold calculated values
+> > v_0_array = np.array([-10,0,10,20]) # starting velocities in m/s
+> > times = np.linspace(0,100,5000) # times between 0 and 10s
+> > velocity_array = np.zeros((4,5000)) # empty array to hold calculated values
 > >
 > > for i, v_0 in enumerate(v_0_array):
 > >  for j,time in enumerate(times): 
@@ -344,7 +360,7 @@ Although this approach generates the correct velocity values, we can use [Numpy 
 > {: .solution}
 >
 > For loops can be computationally inefficient. To speed up this calculation we can make use of vectorized 
-> operations in Numpy. Use [Numpy operations](https://numpy.org/doc/stable/user/quickstart.html#basic-operations) and [broadcasting](https://numpy.org/doc/stable/user/basics.broadcasting.html) to re-write this code so it executes faster. To measure the
+> operations in np. Use [Numpy operations](https://np.org/doc/stable/user/quickstart.html#basic-operations) and [broadcasting](https://np.org/doc/stable/user/basics.broadcasting.html) to re-write this code so it executes faster. To measure the
 > execution 
 > time you can use the 
 > [`%%timeit` Jupyter magic command](https://ipython.readthedocs.io/en/stable/interactive/magics.html#magic-timeit).
@@ -355,15 +371,15 @@ Although this approach generates the correct velocity values, we can use [Numpy 
 > > import numpy
 > >
 > > g = 9.81 # acceleration due to gravity in m/s^2
-> > v_0 = numpy.array([[-10,0,10,20]]).transpose() # starting velocities in m/s
-> > times = numpy.array([numpy.linspace(0,100,5000)]) # times between 0 and 10s
+> > v_0 = np.array([[-10,0,10,20]]).transpose() # starting velocities in m/s
+> > times = np.array([np.linspace(0,100,5000)]) # times between 0 and 10s
 > > velocity_array = v_0 + g*times
 > > ~~~
 > > {: .python}
 > {: .solution}
 > 
 > Note that the `v_0` array in the example code above is transposed to allow 
-> [Numpy broadcasting](https://numpy.org/doc/stable/user/basics.broadcasting.html) between
+> [Numpy broadcasting](https://np.org/doc/stable/user/basics.broadcasting.html) between
 > two differently shaped arrays
 {: .challenge}
 
@@ -375,7 +391,7 @@ Although this approach generates the correct velocity values, we can use [Numpy 
 > import numpy
 > import math
 > 
-> x = numpy.array([2,6,7])
+> x = np.array([2,6,7])
 > print(math.sqrt(x))
 > ~~~
 > {: .python}
@@ -384,7 +400,7 @@ Although this approach generates the correct velocity values, we can use [Numpy 
 > >
 > > This code will produce an error because `math.sqrt` can only take the square root of python scalars 
 > > (integers or floats) - it can't take a Numpy array as an argument. 
-> > To find the square root of elements in an array we must use `Numpy.sqrt`. 
+> > To find the square root of elements in an array we must use `np.sqrt`. 
 > > Numpy takes the square root 
 > > [element-wise](https://scipy-lectures.org/intro/numpy /operations.html#elementwise-operations).
 > > 

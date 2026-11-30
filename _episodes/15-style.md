@@ -168,7 +168,7 @@ calc_bulk_density(mass, volume)
 >                 mass = 10
 >                 k=y
 >                 
->                 print("The angular frqency is", numpy.sqrt(k/mass))
+>                 print("The angular frqency is", np.sqrt(k/mass))
 > ~~~
 > {: .python}
 >

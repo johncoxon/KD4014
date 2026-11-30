@@ -12,7 +12,7 @@ objectives:
 - "Apply mathematical and statistical operations across 1d and 2d arrays"
 keypoints:
 - "There are often multiple ways to approach a programming task"
-- "Fit a polynomial function to data using the `numpy.polyfit` function"
+- "Fit a polynomial function to data using the `np.polyfit` function"
 - "Use the scipy.constants module for physical constants"
 - "Numpy simplifies and speeds up array operations"
 - "There are Numpy functions for statistical analysis"
@@ -21,7 +21,7 @@ keypoints:
 ---
 
 In earlier tutorials we have read-in and plotted our raw transmittance spectroscopy data. 
-In this tutorial we will analyse this data to calculate the band gap of each material. For our analysis we will make use of a number of functions in the Numpy library: `numpy.polyfit`, `numpy.polyval` and `numpy.roots`.
+In this tutorial we will analyse this data to calculate the band gap of each material. For our analysis we will make use of a number of functions in the Numpy library: `np.polyfit`, `np.polyval` and `np.roots`.
 We will also use Numpy array operations to calculate the reflectance of each material.
 
 ### Digging a little deeper into transmittance spectroscopy
@@ -48,12 +48,12 @@ plt.plot(wavelengths[50:111],ITO_transmittance[50:111],label='ITO')
 
 We have done this manually, and "by eye", but there are ways  - beyond the scope of this course - to automate this process and reduce role of human judgement. For example, see [this answer](https://stackoverflow.com/a/13728059) on the very useful site Stack Overflow.
 
-## Fit a polynomial function to data using the `numpy.polyfit` function
+## Fit a polynomial function to data using the `np.polyfit` function
 
-We can fit a polynomial to this data slice using the `numpy.polyfit` function. This function uses a [least-squares method](https://www.youtube.com/watch?v=P8hT5nDai6A) to perform the fitting. In this case, we know that is is a first order polynomial (straight line) - but note that least squares methods (and the polyfit function) can be used to fit higher order polynomials.
+We can fit a polynomial to this data slice using the `np.polyfit` function. This function uses a [least-squares method](https://www.youtube.com/watch?v=P8hT5nDai6A) to perform the fitting. In this case, we know that is is a first order polynomial (straight line) - but note that least squares methods (and the polyfit function) can be used to fit higher order polynomials.
 
 ~~~
-fit=numpy.polyfit(wavelengths[50:111],ITO_transmittance[50:111], 1)
+fit=np.polyfit(wavelengths[50:111],ITO_transmittance[50:111], 1)
 print(fit)
 ~~~
 {: .language-python}
@@ -63,12 +63,12 @@ array([   0.79366912, -275.85006769])
 ~~~
 {: .output}
  
-The `polyfit` function returns two values. From the function documentation (`numpy.polyfit?`) we can see that these are the polynomial coefficients with the highest power returned first. As this is a linear fit, the first value is the gradient of the line and the second value is the intercept on the y-axis.
+The `polyfit` function returns two values. From the function documentation (`np.polyfit?`) we can see that these are the polynomial coefficients with the highest power returned first. As this is a linear fit, the first value is the gradient of the line and the second value is the intercept on the y-axis.
 
-We can overlay the fit on our dataset to verify that our fit is sensible. To do this we first evaluate this fit using the `numpy.polyval` function for a number of points along the x-axis.
+We can overlay the fit on our dataset to verify that our fit is sensible. To do this we first evaluate this fit using the `np.polyval` function for a number of points along the x-axis.
 
 ~~~
-fit_val = numpy.polyval(fit,np.linspace(350,410,1000)))
+fit_val = np.polyval(fit,np.linspace(350,410,1000)))
 ~~~
 {: .language-python}
 
@@ -91,10 +91,10 @@ plt.title("ITO transmittance")
 
 ![](../fig/analysis_2.png)
 
-This looks sensible! To calculate the band gap energy of our material we need to calculate the point at which the fit intercepts with the x-axis. As our fit is linear, this point corresponds to the one and only root of our polynomial equation. To find the root(s) of a polynomial equation we can use the `numpy.roots` function.
+This looks sensible! To calculate the band gap energy of our material we need to calculate the point at which the fit intercepts with the x-axis. As our fit is linear, this point corresponds to the one and only root of our polynomial equation. To find the root(s) of a polynomial equation we can use the `np.roots` function.
 
 ~~~
-lambda_0 = numpy.roots(fit)  # in nm
+lambda_0 = np.roots(fit)  # in nm
 print(lambda_0)
 ~~~
 {: .language-python}
@@ -248,7 +248,7 @@ Often, we want to do more than add, subtract, multiply, and divide array element
 to do more complex operations, too.  If we want to find the average absorption for all samples across all wavelengths, for example, we can ask NumPy to compute `data`'s mean value:
 
 ~~~
-print(numpy.mean(ITO_transmittance))
+print(np.mean(ITO_transmittance))
 ~~~
 {: .language-python}
 
@@ -258,7 +258,7 @@ print(numpy.mean(ITO_transmittance))
 {: .output}
 
 `mean` is a [function]({{ page.root }}/reference/#function) that takes
-an array as an [argument]({{ page.root }}/reference/#argument). There are also `numpy.min` and `numpy.max` functions for
+an array as an [argument]({{ page.root }}/reference/#argument). There are also `np.min` and `np.max` functions for
 calculating the minimum or maximum of an array.
 
 ## Numpy functions can be applied across an axis
@@ -267,7 +267,7 @@ What if we need the mean transmittance for each material? In this case we use th
 In this case, we want the mean transmittance across each column (axis 1). We slice the data so as not to include the wavelength values in our calculation.
 
 ~~~
-print(numpy.mean(data[:,1:], axis=1))
+print(np.mean(data[:,1:], axis=1))
 ~~~
 {: .language-python}
 
@@ -279,7 +279,7 @@ print(numpy.mean(data[:,1:], axis=1))
 If we wanted the mean transmittace for each wavelength, we are calculating the mean across each row (axis 0). Again we slice the data so as not to include the wavelength values in our calculation.
 
 ~~~
-print(numpy.mean(data[:,1:], axis=0))
+print(np.mean(data[:,1:], axis=0))
 ~~~
 {: .language-python}
 
@@ -378,7 +378,7 @@ print(numpy.mean(data[:,1:], axis=0))
 > > import numpy
 > > 
 > > def min_in_data(filename):
-> >     data = numpy.loadtxt(fname=filename, delimiter=',')
+> >     data = np.loadtxt(fname=filename, delimiter=',')
 > >     return data.min()
 > > ~~~
 > {: .python}

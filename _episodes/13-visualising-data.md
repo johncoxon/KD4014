@@ -56,7 +56,7 @@ Now each time we want to use the `plot` function we can call it using `plt.plot`
 First, as in earlier tutorials, let's read-in the cleaned data and assign the wavelengths and transmittance data to variables:
 
 ~~~
-numpy.loadtxt("./data/transmittance_cleaned.csv")
+np.loadtxt("./data/transmittance_cleaned.csv")
 wavelengths = data[:,0]
 ITO_transmittance = data[:,1]
 CdS_transmittance = data[:,2]
@@ -214,7 +214,7 @@ A good starting point for exploring the options is by looking online: The [offic
 > > ~~~
 > > # One method
 > > axes3.set_ylabel('min')
-> > axes3.plot(numpy.min(data, axis=0))
+> > axes3.plot(np.min(data, axis=0))
 > > axes3.set_ylim(0,6)
 > > ~~~
 > > {: .language-python}
@@ -223,10 +223,10 @@ A good starting point for exploring the options is by looking online: The [offic
 > > ## Solution
 > > ~~~
 > > # A more automated approach
-> > min_data = numpy.min(data, axis=0)
+> > min_data = np.min(data, axis=0)
 > > axes3.set_ylabel('min')
 > > axes3.plot(min_data)
-> > axes3.set_ylim(numpy.min(min_data), numpy.max(min_data) * 1.1)
+> > axes3.set_ylim(np.min(min_data), np.max(min_data) * 1.1)
 > > ~~~
 > > {: .language-python}
 > {: .solution}
