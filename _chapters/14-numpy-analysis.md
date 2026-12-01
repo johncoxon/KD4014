@@ -257,8 +257,8 @@ print(np.mean(ITO_transmittance))
 ~~~
 {: .output}
 
-`mean` is a [function]({{ page.root }}/reference/#function) that takes
-an array as an [argument]({{ page.root }}/reference/#argument). There are also `np.min` and `np.max` functions for
+`mean` is a function that takes
+an array as an argument. There are also `np.min` and `np.max` functions for
 calculating the minimum or maximum of an array.
 
 ## Numpy functions can be applied across an axis

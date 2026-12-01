@@ -29,7 +29,7 @@ keypoints:
 
 In this tutorial we will use Numpy to read in experimental data.
 In order to load this data, we need to access
-([import]({{ page.root }}/reference/#import) in Python terminology) a library called
+(import in Python terminology) a library called
 [NumPy](http://docs.scipy.org/doc/numpy/ "NumPy Documentation").  In general you should use this
 library if you want to do fancy things with numbers, especially if you have matrices or arrays.  We
 can import NumPy using:
@@ -69,7 +69,7 @@ import numpy as np
 ## The `loadtxt` function is used to read in .csv data
 
 To load the data file we can use the expression `np.loadtxt(...)`. This is a [function call]({{ page.root }}/reference/#function-call)
-that asks Python to run the [function]({{ page.root }}/reference/#function) `loadtxt` which
+that asks Python to run the function `loadtxt` which
 belongs to the `numpy` library.
 
 ~~~
@@ -87,7 +87,7 @@ only a few rows and columns are shown
 Also note that, to save space, Python displays numbers as `1.` instead of `1.0`
 when there's nothing after the decimal point.
 
-`np.loadtxt` has three [arguments]({{ page.root }}/reference/#argument): the name of the file we want to read, the delimiter which separates data values in the file and the number of rows to skip when reading the file. The first row contains column names, and so we ask Numpy to skip this.
+`np.loadtxt` has three arguments: the name of the file we want to read, the delimiter which separates data values in the file and the number of rows to skip when reading the file. The first row contains column names, and so we ask Numpy to skip this.
 
 
 ### What is the meaning of this data?
@@ -162,7 +162,7 @@ print(data)
 ## An array is a central data structure of the NumPy library
 
 First,
-let's ask what [type]({{ page.root }}/reference/#type) of thing `data` refers to:
+let's ask what type of thing `data` refers to:
 
 ~~~
 print(type(data))
