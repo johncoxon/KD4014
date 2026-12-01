@@ -10,61 +10,40 @@ In addition, you will need an up-to-date web browser.
 
 ## Installing Python Using Anaconda
 
-[Python][python] is a popular language for scientific computing, and great for
+[Python] is a popular language for scientific computing, and great for
 general-purpose programming as well. Installing all of its scientific packages
 individually can be a bit difficult, however, so we recommend the all-in-one
-installer [Anaconda][anaconda].
+installer [Anaconda].
 
 Regardless of how you choose to install it, please make sure you install Python
 version 3.x (e.g., 3.4 is fine). Also, please set up your python environment at
 in advance of the workshop.
 
-### Windows - [Video tutorial][video-windows]
+### Windows ([video tutorial][Windows video])
 
-1. Open [https://www.anaconda.com/download][continuum-windows]
-   with your web browser.
-
+1. Open [Anaconda's Choose Your Download page] with your web browser.
 2. Download the Python 3 installer for Windows.
+3. Double-click the executable and install Python 3. We will use most of the default settings: the only exception is to
+check **Add Anaconda to my PATH environment variable**.
 
-3. Double-click the executable and install Python 3 using _MOST_ of the
-   default settings, the only exception is to check **Add Anaconda to my PATH environment variable**.
+### Mac OS X ([video tutorial][Mac video])
 
-### Mac OS X - [Video tutorial][video-mac]
-
-1. Open [https://www.anaconda.com/download][continuum-mac]
-   with your web browser.
-
+1. Open [Anaconda's Choose Your Download page] with your web browser.
 2. Download the Python 3 installer for OS X.
-
 3. Install Python 3 using all of the defaults for installation.
 
 ## Getting the Data
 
-To obtain the data we will be using, download the file
-[transmittance.csv]({{page.root}}/data/transmittance.csv).
+To obtain the data we will be using, download the file [transmittance.csv]({{page.root}}/data/transmittance.csv).
 
 ## Starting Python
 
-We will teach Python using the [Jupyter notebook][jupyter], a
-programming environment that runs in a web browser. Jupyter requires a reasonably
-up-to-date browser, preferably a current version of Chrome, Safari, or Firefox
-(note that Internet Explorer version 9 and below are *not* supported). If you
-installed Python using Anaconda, Jupyter should already be on your system (search for `Jupyter Notebook'). If
-you did not use Anaconda, use the Python package manager pip
-(see the [Jupyter website][jupyter-install] for details.)
+We will teach Python using [Jupyter] Notebook, a programming environment that runs in a web browser. Jupyter requires a
+reasonably up-to-date browser, preferably a current version of Chrome, Safari, or Firefox. If you
+installed Python using Anaconda, Jupyter should already be on your system (search for `Jupyter Notebook`). If
+you did not use Anaconda, use the Python package manager `pip` (not recommended for newer programmers).
 
-## Binder as an alternative
+{% include links.md %}
 
-As a (not so great) alternative you can complete the tutorials in this course using the Binder service running through a web browser. Simply click on the "launch binder" button here: [https://github.com/lucydot/empty_binder](https://github.com/lucydot/empty_binder), wait a while whilst the virtual environment is created, and then click on `Python 3` under Notebook.
-
-Why is this a not-so-great alternative? Well firstly, the binder will time-out after a period of inactivity (about 15 minutes) and so you risk losing your work! Secondly, your work cannot be stored on Binder - so you will have to download if you would like to keep a copy. Thirdly, you cannot upload your work - so you have to start from scratch each time you use it. But still, if you cannot access Jupyter Notebook any other way - this is an option that requires only a web browser and internet connection.
-
-[anaconda]: https://www.anaconda.com/
-[continuum-mac]: https://www.anaconda.com/download/#macos
-[continuum-linux]: https://www.anaconda.com/download/#linux
-[continuum-windows]: https://www.anaconda.com/download/#windows
-[jupyter]: http://jupyter.org/
-[jupyter-install]: http://jupyter.readthedocs.io/en/latest/install.html#optional-for-experienced-python-developers-installing-jupyter-with-pip
-[python]: https://python.org
-[video-mac]: https://www.youtube.com/watch?v=TcSAln46u9U
-[video-windows]: https://www.youtube.com/watch?v=xxQ0mzZ8UvA
+[Mac video]: https://www.youtube.com/watch?v=TcSAln46u9U
+[Windows video]: https://www.youtube.com/watch?v=xxQ0mzZ8UvA

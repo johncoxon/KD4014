@@ -2,7 +2,6 @@
 layout: lesson
 root: .
 ---
-
 Welcome to the Python (Physics) component of KD4014: "Research, Analysis and Presentation". This course is an
 introduction to programming in Python for physicists with little or no previous scientific programming experience.
 

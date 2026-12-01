@@ -3980,6 +3980,7 @@ select[multiple].input-group-sm > .input-group-btn > .btn {
   padding-left: 0;
   margin-bottom: 0;
   list-style: none;
+  font-size: 18px;
 }
 .nav > li {
   position: relative;

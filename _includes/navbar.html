@@ -1,39 +1,35 @@
-{% comment %}
-  Lesson navigation bar.
-{% endcomment %}
+{% comment %} Lesson navigation bar. {% endcomment %}
 <nav class="navbar navbar-default">
-  <div class="container-fluid">
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
-        <span class="sr-only">Toggle navigation</span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-      </button>
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
+            data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
 
+            {% comment %} Always show link to home page. {% endcomment %}
+            <a class="navbar-brand" href="{{ page.root }}{% link index.md %}">Home</a>
+        </div>
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+            <ul class="nav navbar-nav">
+                {% if site.kind == "lesson" %}
+                {% comment %} Show setup instructions. {% endcomment %}
+                <li><a href="{{ page.root }}{% link setup.md %}">Setup</a></li>
 
-
-      {% comment %} Always show link to home page. {% endcomment %}
-      <a class="navbar-brand" href="{{ page.root }}{% link index.md %}">Home</a>
-
-    </div>
-    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-      <ul class="nav navbar-nav">
-
-        {% if site.kind == "lesson" %}
-	{% comment %} Show setup instructions. {% endcomment %}
-        <li><a href="{{ page.root }}{% link setup.md %}">Setup</a></li>
-
-        {% comment %} Show lesson chapters for lessons. {% endcomment %}
-        <li class="dropdown">
-          <a href="{{ page.root }}/" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Chapters<span class="caret"></span></a>
-          <ul class="dropdown-menu">
-            {% for chapter in site.chapters %}
-            <li><a href="{{ page.root }}{{ chapter.url }}">{{ chapter.title }}</a></li>
-            {% endfor %}
-          </ul>
-        </li>
-	{% endif %}
+                {% comment %} Show lesson chapters for lessons. {% endcomment %}
+                <li class="dropdown">
+                    <a href="{{ page.root }}/" class="dropdown-toggle" data-toggle="dropdown" role="button"
+                    aria-haspopup="true" aria-expanded="false">Chapters<span class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        {% for chapter in site.chapters %}
+                        <li><a href="{{ page.root }}{{ chapter.url }}">{{ chapter.title }}</a></li>
+                        {% endfor %}
+                    </ul>
+                </li>
+                {% endif %}
 
 	{% comment %} Always show the course reference and license. {% endcomment %}
         <li><a href="{{ page.root }}{% link reference.md %}">Reference</a></li>

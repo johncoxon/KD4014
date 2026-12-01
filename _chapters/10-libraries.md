@@ -22,15 +22,15 @@ Importing a library is like getting a piece of lab equipment out of a storage lo
 up on the bench. Libraries provide additional functionality to the basic Python package, much like
 a new piece of equipment adds functionality to a lab space. Just like in the lab, importing too
 many libraries can sometimes complicate and slow down your programs - so we only import what we
-need for each program. 
+need for each program.
 
 *   A *library* is a collection of files (called *modules*) that contains
     functions for use by other programs.
     *   May also contain data values (e.g., numerical constants) and other things.
     *   Library's contents are supposed to be related, but there's no way to enforce that.
-*   The Python [standard library][stdlib] is an extensive suite of modules that comes
+*   The [Python standard library] is an extensive suite of modules that comes
     with Python itself.
-*   Many additional libraries are available from [PyPI][pypi] (the Python Package Index).
+*   Many additional libraries are available from [PyPI] (the Python Package Index).
 *   We will see later how to write new libraries.
 
 > ## Libraries and modules
@@ -63,8 +63,7 @@ cos(pi) is -1.0
 For example, `math.cos(pi)` won't work: the reference to `pi`
         doesn't somehow "inherit" the function's reference to `math`.
 
-This [dotted notation]({{ page.root }}/reference/#dotted-notation)
-is used everywhere in Python: the thing that appears before the dot contains the thing that
+This dotted notation is used everywhere in Python: the thing that appears before the dot contains the thing that
 appears after.
 
 As an example, John Smith is the John that belongs to the Smith family.
@@ -173,13 +172,13 @@ cos(pi) is -1.0
 > ~~~
 > {: .python}
 >
-> 1. Which [standard library][stdlib] module could help you?
+> 1. Which [Python standard library] module could help you?
 > 2. Which function would you select from that module? Are there alternatives?
 > 3. Try to write a program that uses the function.
 >
 > > ## Solution
 > >
-> > The [random module](randommod) seems like it could help you.
+> > The [`random` module][random module] seems like it could help.
 > >
 > > The string has 11 characters, each having a positional index from 0 to 10.
 > > You could use `random.randrange` function (or the alias `random.randint`
@@ -241,9 +240,9 @@ cos(pi) is -1.0
 > > ## Solution
 > >
 > > ~~~
-> > import math 
+> > import math
 > > import random
-> > bases = "ACTTGCTTGAC" 
+> > bases = "ACTTGCTTGAC"
 > > n_bases = len(bases)
 > > idx = random.randrange(n_bases)
 > > print("random base", bases[idx], "base index", idx)
@@ -393,6 +392,4 @@ cos(pi) is -1.0
 > {: .solution}
 {: .challenge}
 
-[pypi]: https://pypi.python.org/pypi/
-[stdlib]: https://docs.python.org/3/library/
-[randommod]: https://docs.python.org/3/library/random.html
+{% include links.md %}
