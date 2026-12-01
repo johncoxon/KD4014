@@ -16,8 +16,8 @@ individually can be a bit difficult, however, so we recommend the all-in-one
 installer [Anaconda][anaconda].
 
 Regardless of how you choose to install it, please make sure you install Python
-version 3.x (e.g., 3.4 is fine). Also, please set up your python environment at 
-in advance of the workshop.  
+version 3.x (e.g., 3.4 is fine). Also, please set up your python environment at
+in advance of the workshop.
 
 ### Windows - [Video tutorial][video-windows]
 
@@ -40,16 +40,16 @@ in advance of the workshop.
 
 ## Getting the Data
 
-To obtain the data we will be using, download the file 
+To obtain the data we will be using, download the file
 [transmittance.csv]({{page.root}}/data/transmittance.csv).
 
 ## Starting Python
 
-We will teach Python using the [Jupyter notebook][jupyter], a 
-programming environment that runs in a web browser. Jupyter requires a reasonably 
-up-to-date browser, preferably a current version of Chrome, Safari, or Firefox 
-(note that Internet Explorer version 9 and below are *not* supported). If you 
-installed Python using Anaconda, Jupyter should already be on your system (search for `Jupyter Notebook'). If 
+We will teach Python using the [Jupyter notebook][jupyter], a
+programming environment that runs in a web browser. Jupyter requires a reasonably
+up-to-date browser, preferably a current version of Chrome, Safari, or Firefox
+(note that Internet Explorer version 9 and below are *not* supported). If you
+installed Python using Anaconda, Jupyter should already be on your system (search for `Jupyter Notebook'). If
 you did not use Anaconda, use the Python package manager pip
 (see the [Jupyter website][jupyter-install] for details.)
 
@@ -68,8 +68,3 @@ Why is this a not-so-great alternative? Well firstly, the binder will time-out a
 [python]: https://python.org
 [video-mac]: https://www.youtube.com/watch?v=TcSAln46u9U
 [video-windows]: https://www.youtube.com/watch?v=xxQ0mzZ8UvA
-
-
-
-
-  

@@ -1,6 +1,6 @@
 {% comment %}
   Display syllabus in tabular form.
-  Days are displayed if at least one episode has 'start = true'.
+  Days are displayed if at least one chapter has 'start = true'.
 {% endcomment %}
 <div class="syllabus">
   <h2 id="schedule">Schedule</h2>
@@ -8,8 +8,8 @@
   {% assign lesson_number = 0 %}
   {% assign day = 0 %}
   {% assign multiday = false %}
-  {% for episode in site.episodes %}
-    {% if episode.start %}{% assign multiday = true %}{% break %}{% endif %}
+  {% for chapter in site.chapters %}
+    {% if chapter.start %}{% assign multiday = true %}{% break %}{% endif %}
   {% endfor %}
   {% assign current = site.start_time %}
 
@@ -20,8 +20,8 @@
     <td class="col-md-3"><a href="{{ page.root }}{% link setup.md %}">Setup</a></td>
     <td class="col-md-7">Download files required for the lesson</td>
   </tr>
-  {% for episode in site.episodes %}
-    {% if episode.start %} {% comment %} Starting a new day? {% endcomment %}
+  {% for chapter in site.chapters %}
+    {% if chapter.start %} {% comment %} Starting a new day? {% endcomment %}
       {% assign day = day | plus: 1 %}
       {% if day > 1 %} {% comment %} If about to start day 2 or later, show finishing time for previous day {% endcomment %}
         {% assign hours = current | divided_by: 60 %}
@@ -33,23 +33,23 @@
           <td class="col-md-7"></td>
         </tr>
       {% endif %}
-      {% assign current = site.start_time %} {% comment %}Re-set start time of this episode to general daily start time {% endcomment %}
+      {% assign current = site.start_time %} {% comment %}Re-set start time of this chapter to general daily start time {% endcomment %}
     {% endif %}
     {% assign hours = current | divided_by: 60 %}
     {% assign minutes = current | modulo: 60 %}
     <tr>
-      {% if multiday %}<td class="col-md-1">{% if episode.start %}Day {{ day }}{% endif %}</td>{% endif %}
+      {% if multiday %}<td class="col-md-1">{% if chapter.start %}Day {{ day }}{% endif %}</td>{% endif %}
       <td class="{% if multiday %}col-md-1{% else %}col-md-2{% endif %}">{% if hours < 10 %}0{% endif %}{{ hours }}:{% if minutes < 10 %}0{% endif %}{{ minutes }}</td>
       <td class="col-md-3">
         {% assign lesson_number = lesson_number | plus: 1 %}
-	{{ lesson_number }}. <a href="{{ page.root }}{{ episode.url }}">{{ episode.title }}</a>
+	{{ lesson_number }}. <a href="{{ page.root }}{{ chapter.url }}">{{ chapter.title }}</a>
       </td>
       <td class="col-md-7">
-        {% if episode.break %}
+        {% if chapter.break %}
           Break
         {% else %}
-          {% if episode.questions %}
-            {% for question in episode.questions %}
+          {% if chapter.questions %}
+            {% for question in chapter.questions %}
               {{question|markdownify|strip_html}}
               {% unless forloop.last %}
               <br/>
@@ -59,7 +59,7 @@
         {% endif %}
       </td>
     </tr>
-    {% assign current = current | plus: episode.teaching | plus: episode.exercises | plus: episode.break %}
+    {% assign current = current | plus: chapter.teaching | plus: chapter.exercises | plus: chapter.break %}
   {% endfor %}
   {% assign hours = current | divided_by: 60 %}
   {% assign minutes = current | modulo: 60 %}

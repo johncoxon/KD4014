@@ -1,17 +1,17 @@
 {% comment %}
-  Display key points of all episodes for reference.
+  Display key points of all chapters for reference.
 {% endcomment %}
 <h2>Key Points</h2>
 <table class="table table-striped">
-{% for episode in site.episodes %}
-  {% unless episode.break %}
+{% for chapter in site.chapters %}
+  {% unless chapter.break %}
     <tr>
       <td class="col-md-3">
-        <a href="{{ page.root }}{{ episode.url }}">{{ episode.title }}</a>
+        <a href="{{ page.root }}{{ chapter.url }}">{{ chapter.title }}</a>
       </td>
       <td class="col-md-9">
         <ul>
-        {% for keypoint in episode.keypoints %}
+        {% for keypoint in chapter.keypoints %}
         <li>{{ keypoint|markdownify }}</li>
         {% endfor %}
         </ul>

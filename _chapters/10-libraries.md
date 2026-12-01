@@ -214,7 +214,7 @@ cos(pi) is -1.0
 > > {: .python}
 > >
 > > Note that this function returns a list of values. We will learn about
-> > lists in episode 11.
+> > lists in chapter 11.
 > >
 > > There's also other functions you could use, but with more convoluted
 > > code as a result.
