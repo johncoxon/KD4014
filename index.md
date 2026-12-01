@@ -6,12 +6,9 @@ Welcome to the Python (Physics) component of KD4014: "Research, Analysis and Pre
 introduction to programming in Python for physicists with little or no previous scientific programming experience.
 
 > ## Prerequisites
-> 1. Learners should install Python before the course starts.
->    Please see [the setup instructions]({{ page.root }}/setup/)
->    for details.
+> 1. Learners should install Python before the course starts. Please see
+     [the setup instructions]({{ page.root }}/setup/) for details.
 >
-> 2. Learners should download the data before lectures.
->    Please see [the setup instructions]({{page.root}}/setup/)
->    for details.
->
+> 2. Learners should download `transmittance.csv` before lectures. Please see
+     [the setup instructions]({{page.root}}/setup/) for details.
 {: .prereq}
