@@ -421,7 +421,7 @@ IndexError: string index out of range
 > > ## Solution
 > > ~~~
 > > lithium
-> > 
+> >
 > > ~~~
 > > {: .output}
 > {: .solution}
@@ -501,7 +501,7 @@ IndexError: string index out of range
 > > {: .output}
 > > `new = old` makes `new` a reference to the list `old`; `new` and `old` point
 > > towards the same object.
-> > 
+> >
 > > `new = old[:]` however creates a new list object `new` containing all elements
 > > from the list `old`; `new` and `old` are different objects.
 > {: .solution}
@@ -527,3 +527,5 @@ IndexError: string index out of range
 > > {: .python}
 > {: .solution}
 {: .challenge}
+
+{% include links.md %}

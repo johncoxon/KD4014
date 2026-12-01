@@ -20,7 +20,7 @@ keypoints:
 
 ---
 
-In earlier tutorials we have read-in and plotted our raw transmittance spectroscopy data. 
+In earlier tutorials we have read-in and plotted our raw transmittance spectroscopy data.
 In this tutorial we will analyse this data to calculate the band gap of each material. For our analysis we will make use of a number of functions in the Numpy library: `np.polyfit`, `np.polyval` and `np.roots`.
 We will also use Numpy array operations to calculate the reflectance of each material.
 
@@ -62,7 +62,7 @@ print(fit)
 array([   0.79366912, -275.85006769])
 ~~~
 {: .output}
- 
+
 The `polyfit` function returns two values. From the function documentation (`np.polyfit?`) we can see that these are the polynomial coefficients with the highest power returned first. As this is a linear fit, the first value is the gradient of the line and the second value is the intercept on the y-axis.
 
 We can overlay the fit on our dataset to verify that our fit is sensible. To do this we first evaluate this fit using the `np.polyval` function for a number of points along the x-axis.
@@ -198,7 +198,7 @@ double:
 {: .output}
 
 List comprehension syntax is compact but not as readable as the Numpy syntax. Furthermore, for large arrays, Numpy is faster.
- 
+
 If, instead of taking an array and doing arithmetic with a single value (as above), you did the
 arithmetic operation with another array of the same shape, the operation will be done on
 corresponding elements of the two arrays.  Thus:
@@ -228,7 +228,7 @@ tripledata:
 ~~~
 {: .output}
 
-To calculate the reflectance `R` of the ITO we can use the formula $R = \frac{1-T}{1+T}$. 
+To calculate the reflectance `R` of the ITO we can use the formula $R = \frac{1-T}{1+T}$.
 
 ~~~
 ITO_reflectance = (1 - 0.01*ITO_transmittance)/(1 + 0.01*ITO_transmittance)
@@ -289,39 +289,39 @@ print(np.mean(data[:,1:], axis=0))
 {: .output}
 
 > ## Error bars and exponential growth
-> 
+>
 > This question is partly modelled on the a [blog post](https://towardsdatascience.com/modeling-exponential-growth-49a2b6f22e1f). There is also a nice
 > [3Blue1Brown video on exponential growth in the context of Covid](https://www.youtube.com/watch?v=Kas0tIxDvrg).
-> 
-> We have the following (hypothetical) data for the number of Covid cases at a university over a two-week period: 
+>
+> We have the following (hypothetical) data for the number of Covid cases at a university over a two-week period:
 > `3, 4, 8, 15, 32, 65, 128, 253, 512, 1025, 2049, 4090, 8191, 16387`. Each data point corresponds to the positive test results received on a single day.
 >
 > Create a one-dimenstional Numpy array to hold this data. Scatter plot the data and save as a `.png` file. Save the raw data to a `.csv` (comma separated variable) or `.txt` file.
-> 
+>
 > > ## Solution
 > > ~~~
 > > import numpy as np
 > > import matplotlib.pyplot as plt
-> > 
+> >
 > > case_numbers = np.array([3,4,8,15,32,65,128,253,512,1025,2049,4090,8191,16387])
 > > plt.scatter(np.arange(0,15),case_numbers)
 > > plt.xlabel("Day number")
 > > plt.ylabel("Covid case count")
-> > 
+> >
 > > plt.savefig("Covid_case_numbers_plot.png")
 > > np.savetxt("Covid_case_numbers_data.csv", case_numbers, delimiter=",")
 > > ~~~
 > > {: .language-python}
 > {: .solution}
-> 
+>
 > An administrator realises that some test results may have been filed a day late or a day early. This makes the error bar on the case numbers +/- 200.
-> Using the `matplotlib.pyplot.errorbar` function with the `yerr` keyword argument plot the case number data with error bars. 
+> Using the `matplotlib.pyplot.errorbar` function with the `yerr` keyword argument plot the case number data with error bars.
 > Label your axes and title  the plot.
-> 
+>
 > > ## Solution
 > > ~~~
 > > import matplotlib.pyplot as plt
-> > 
+> >
 > > plt.errorbar(day,case_numbers,yerr=200)
 > > plt.xlabel("Time (days)")
 > > plt.ylabel("Case numbers")
@@ -329,31 +329,31 @@ print(np.mean(data[:,1:], axis=0))
 > > ~~~
 > > {: .language-python}
 > {: .solution}
-> 
-> By taking a logarithm of the data, fit a straight line to the case number data and predict the exponential growth factor. 
-> 
+>
+> By taking a logarithm of the data, fit a straight line to the case number data and predict the exponential growth factor.
+>
 > > ## Solution
 > > From scanning the blog post we can see that the growth factor is the base of the exponential.
 > > Assuming the growth is exponential, to generate a straight-(ish) line we first need to take a logarithm of the case values data.
-> > We can then fit a straight line to this to calculate the logarithm of the growth factor. 
+> > We can then fit a straight line to this to calculate the logarithm of the growth factor.
 > > ~~~
 > > log_growth_factor, log_starting_case_number = np.polyfit(day,np.log(case_numbers),1)
 > > growth_factor = np.exp(log_growth_factor)
 > > ~~~
 > > {: .language-python}
 > {: .solution}
-> 
-> From inspecting the data, does the calculated growth factor make sense? 
-> 
+>
+> From inspecting the data, does the calculated growth factor make sense?
+>
 > > ## Solution
-> > The data roughly doubles each day. The calculated growth factor is 1.94, which is reassuringly close to 2. 
+> > The data roughly doubles each day. The calculated growth factor is 1.94, which is reassuringly close to 2.
 > {: .solution}
 {: .challenge}
 
 > ## Calculating the band gap of photovoltaic materials
-> 
-> In the tutorial we calculate the band gap of ITO. 
-> Following the same procedure, calculate the band gap of one of the following photovoltaic materials: CdS, Si or GaAs. 
+>
+> In the tutorial we calculate the band gap of ITO.
+> Following the same procedure, calculate the band gap of one of the following photovoltaic materials: CdS, Si or GaAs.
 > To verify your code compare your band gap value to those found in the literature
 {: .challenge}
 
@@ -376,7 +376,7 @@ print(np.mean(data[:,1:], axis=0))
 > >
 > > ~~~
 > > import numpy
-> > 
+> >
 > > def min_in_data(filename):
 > >     data = np.loadtxt(fname=filename, delimiter=',')
 > >     return data.min()
@@ -385,4 +385,4 @@ print(np.mean(data[:,1:], axis=0))
 > {: .solution}
 {: .challenge}
 
-
+{% include links.md %}

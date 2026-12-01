@@ -347,3 +347,5 @@ final velocity: 30.0
 > > {: .python}
 > {: .solution}
 {: .challenge}
+
+{% include links.md %}

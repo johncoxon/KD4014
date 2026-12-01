@@ -20,9 +20,9 @@ keypoints:
 *   [SciPy](https://scipy.org) is a rich collection of scientific utilities.
     It is also the name of [a series of annual conferences](https://conference.scipy.org/).
 
-*   [Jupyter](https://jupyter.org) is the home of the Jupyter Notebook.
+*   [Jupyter] is the home of the Jupyter Notebook.
 
-*   [Pandas](https://pandas.pydata.org) is the home of the Pandas data library which is useful when processing larger, more complex data files.
+*   [Pandas] is the home of the Pandas data library which is useful when processing larger, more complex data files.
 
 *   Stack Overflow's [general Python section](http://stackoverflow.com/questions/tagged/python)
     can be helpful,
@@ -34,3 +34,5 @@ keypoints:
 ## Final message
 
 Keep going: programming isn't always easy, but it can be very rewarding.
+
+{% include links.md %}

@@ -4,6 +4,8 @@
 [Jupyter]: https://jupyter.org/
 [Markdown]: https://en.wikipedia.org/wiki/Markdown
 [MIT licence]: https://opensource.org/licenses/mit-license.html
+[NumPy]: https://docs.scipy.org/doc/numpy/
+[Pandas]: https://pandas.pydata.org
 [PyPI]: https://pypi.python.org/pypi/
 [Python]: https://python.org
 [Python standard library]: https://docs.python.org/3/library/

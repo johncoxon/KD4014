@@ -187,7 +187,7 @@ result of call is: None
 > >
 > > ~~~
 > > calling <function report at 0x7fd128ff1bf8> 22.5
-> > ~~~ 
+> > ~~~
 > > {: .output}
 > >
 > > A function call always needs parenthesis, otherwise you get memory address of the function object. So, if we wanted to call the function named report, and give it the value 22.5 to report on, we could have our function call as follows
@@ -227,12 +227,12 @@ result of call is: None
 >    print(joined)
 > ~~~
 > {: .python}
-> 
+>
 > > ## Solution
-> > 
+> >
 > > 1. The first line of output (`1871/3/19`) is from the print function inside `print_date()`, while the second line
 > > is from the print function below the function call. All of the code inside `print_date()` is executed first, and
-> > the program then "leaves" the function and executes the rest of the code.   
+> > the program then "leaves" the function and executes the rest of the code.
 > > 2. The problem with the example is that the function is defined *after* the call to the function is made. Python
 > > therefore doesn't understand the function call.
 > {: .solution}
@@ -292,17 +292,17 @@ result of call is: None
 > 2.  When and why is it useful to call functions this way?
 >
 > > ## Solution
-> > 
+> >
 > > 1. `2003/2/1`
-> > 2. Using named arguments can make code more readable since one can see from the function call what name the different arguments 
-> > have inside the function. It can also reduce the chances of passing arguments in the wrong order, since by using named arguments 
+> > 2. Using named arguments can make code more readable since one can see from the function call what name the different arguments
+> > have inside the function. It can also reduce the chances of passing arguments in the wrong order, since by using named arguments
 > > the order doesn't matter.
 > {: .solution}
 {: .challenge}
 
 > ## Encapsulate of If/Print Block
 >
-> The code below will run on a label-printer for chicken eggs.  A digital scale will report a chicken egg mass (in grams) to the computer and then the computer will print a label.  
+> The code below will run on a label-printer for chicken eggs.  A digital scale will report a chicken egg mass (in grams) to the computer and then the computer will print a label.
 >
 > Please re-write the code so that the if-block is folded into a function.
 >
@@ -315,7 +315,7 @@ result of call is: None
 >     mass=70+20.0*(2.0*random.random()-1.0)
 >
 >     print(mass)
->    
+>
 >     #egg sizing machinery prints a label
 >     if(mass>=85):
 >        print("jumbo")
@@ -340,7 +340,7 @@ result of call is: None
 >     # the (random) mass will be 70 +/- 20 grams
 >     mass=70+20.0*(2.0*random.random()-1.0)
 >
->     print(mass,print_egg_label(mass))    
+>     print(mass,print_egg_label(mass))
 >
 > ~~~
 > {: .python}
@@ -387,19 +387,19 @@ result of call is: None
 
 > ## Error propagation
 >
-> In experimental work it is common for a quantity of interest to be calculated from a combination of direct measurements. It is important to remember that all 
+> In experimental work it is common for a quantity of interest to be calculated from a combination of direct measurements. It is important to remember that all
 >  experimentally measured quantities present an uncertainty that will affect the final result.
-> 
-> The uncertainty is determined by the measurement instrument and settings. For example, if we measure a triangle with a caliper (resolution 0.1mm) we will get a 
+>
+> The uncertainty is determined by the measurement instrument and settings. For example, if we measure a triangle with a caliper (resolution 0.1mm) we will get a
 > more accurate value than if we use a ruler (resolution 1mm). But remember that whichever instrument we use we will introduce some amount of uncertainty.
-> 
-> This uncertainty can be quantified using error propagation formulae 
+>
+> This uncertainty can be quantified using error propagation formulae
 > (for more on this there is a website [here](https://www.geol.lsu.edu/jlorenzo/geophysics/uncertainties/Uncertaintiespart2.html)). For example, if we are
 > adding two quantities together ($Z=X+Y$) the standard error $\Delta Z$ can be calculated using the relation $(\Delta Z)^2 = (\Delta X)^2 + (\Delta Y)^2$
 >
-> Write a function which calculates the perimeter of an equilateral triangle and the standard error associated with this perimeter. 
+> Write a function which calculates the perimeter of an equilateral triangle and the standard error associated with this perimeter.
 > The function argument will specify the length of the triangle sides and the uncertainty associated with each measurement.
-> 
+>
 > > ## Solution
 > >
 > > ~~~
@@ -411,3 +411,5 @@ result of call is: None
 > > {: .python}
 > {: .solution}
 {: .challenge}
+
+{% include links.md %}

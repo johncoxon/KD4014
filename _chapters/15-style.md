@@ -42,7 +42,7 @@ can check your code for compliance with PEP8.
 Assertions are a simple, but powerful method for making sure that the context in which your code is executing is as you expect.
 
 ~~~
-def calc_bulk_density(mass, volume):  
+def calc_bulk_density(mass, volume):
     assert volume > 0, "Volume is less than zero (unphysical)"
     return mass / volume
 ~~~
@@ -58,7 +58,7 @@ If the assertion is `False`, the Python interpreter raises an `AssertionError` r
 *   Called a *docstring* (short for "documentation string").
 
 ~~~
-def calc_bulk_density(mass, volume): 
+def calc_bulk_density(mass, volume):
     "Return dry bulk density = powder mass / powder volume."
     assert volume > 0
     return mass / volume
@@ -162,12 +162,12 @@ calc_bulk_density(mass, volume)
 > ~~~
 > import math
 > import numpy
-> 
+>
 > spring_constant = [3.1,7.2,2.7]
 > for x,y in enumerate(spring_constant):
 >                 mass = 10
 >                 k=y
->                 
+>
 >                 print("The angular frqency is", np.sqrt(k/mass))
 > ~~~
 > {: .python}
@@ -246,7 +246,7 @@ calc_bulk_density(mass, volume)
 > > string_machine('et cetera', 10)
 > > ~~~
 > > {: .python}
-> > 
+> >
 > > ~~~
 > > et cetera
 > > *****-***
@@ -263,3 +263,5 @@ calc_bulk_density(mass, volume)
 > > {: .output}
 > {: .solution}
 {: .challenge}
+
+{% include links.md %}

@@ -107,3 +107,5 @@ NameError: name 'temperature' is not defined
 > ~~~
 > {: .error}
 {: .challenge}
+
+{% include links.md %}

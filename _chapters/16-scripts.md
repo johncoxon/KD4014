@@ -12,7 +12,7 @@ objectives:
 - "Write a Python script which takes a command line argument"
 keypoints:
 - Copy/paste or use the `%%writefile myfile.py` notebook magic to export a single cell
-- Use `jupyter nbconvert --to script my_notebook.ipynb` to export a complete notebook 
+- Use `jupyter nbconvert --to script my_notebook.ipynb` to export a complete notebook
 - Use `python3 script_name.py` to run a script from the terminal
 - Import the `sys` module and use `sys.argv` to take a command line argument
 ---
@@ -92,7 +92,7 @@ plt.show()
 >
 >
 > This uses the [nbconvert tool](https://github.com/jupyter/nbconvert).
-> 
+>
 {: .callout}
 
 We can now run the script in a terminal to generate the plot. Note that the transmittance data file will need to be in a  sub-folder called `data`.
@@ -149,9 +149,12 @@ plt.show()
 ~~~
 {: .language-python}
 
-In this example `sys.argv[1]` should correspond to the cleaned data file, and `sys.argv[2]` should correspond to the name you would like to give the resulting plot. 
+In this example `sys.argv[1]` should correspond to the cleaned data file, and `sys.argv[2]` should correspond to the name you would like to give the resulting plot.
 
 ~~~
 python3 absorption_plots.py ./data/transmittance_cleaned.csv ./transmittance_plot_scr.png
 ~~~
 {: .language-bash}
+
+{% include links.md %}
+
