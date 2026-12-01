@@ -19,15 +19,16 @@ keypoints:
 The mathematician Richard Hamming once said, "The purpose of computing is insight, not numbers," and
 the best way to develop insight is often to visualize data.  Visualization deserves an entire
 lecture of its own, but we can explore a few features of Python's `matplotlib` library here.  While
-there is no official plotting library, `matplotlib` is the _de facto_ standard.  Let's import it - 
+there is no official plotting library, `matplotlib` is the _de facto_ standard.  Let's import it:
 
 ~~~
-import matplotlib.pyplot
+import matplotlib
 ~~~
 {: .language-python}
 
-Everytime we use a function from this library - say the `plot` function we need to pre-pend it with the library name `matplotlib.pyplot`. Typing `matplotlib.pyplot.plot` many times is quite repetative and can lead easily to typo-mistakes. 
-Instead we can import the library with a shortened nickname:
+Everytime we use a function from this library -- say the `plot` function -- we need to prepend it with the library name
+`matplotlib.pyplot`. Typing `matplotlib.pyplot.plot` many times is quite repetative and can lead easily to typographical
+mistakes. Instead we can import the library with a shortened nickname, as we did with NumPy.
 
 ~~~
 import matplotlib.pyplot as plt
@@ -36,155 +37,153 @@ import matplotlib.pyplot as plt
 
 Now each time we want to use the `plot` function we can call it using `plt.plot` instead.
 
-> ## Some IPython Magic
->
-> If you're using an IPython / Jupyter notebook,
-> you'll need to execute the following command
-> in order for your matplotlib images to appear
-> in the notebook when `show()` is called:
->
-> ~~~
-> %matplotlib inline
-> ~~~
-> {: .language-python}
->
-> The `%` indicates an IPython magic function -
-> a function that is only valid within the notebook environment.
-> Note that you only have to execute this function once per notebook.
-{: .callout}
+## Basic plots can be generated quickly with matplotlib
 
-First, as in earlier tutorials, let's read-in the cleaned data and assign the wavelengths and transmittance data to variables:
+Let's take a look at the transmittance data for the ITO that we loaded in
+[the previous chapters]({{ page.root }}/12-numpy-selecting):
 
 ~~~
-np.loadtxt("./data/transmittance_cleaned.csv")
-wavelengths = data[:,0]
-ITO_transmittance = data[:,1]
-CdS_transmittance = data[:,2]
-Si_transmittance = data[:,3]
-GaAs_transmittance = data[:,4]
-~~~
-{: .callout}
-
-# Basic plots can be generated quickly with matplotlib
-
-Let's take a look at the transmittance data for the ITO:
-
-~~~
-plt.plot(ITO_transmittance)
+plt.plot(ito_transmittance)
 plt.show()
 ~~~
 {: .language-python}
 
-![](../fig/transmission_1.png)
+![](../fig/transmittance-1.png)
 
-Here we have asked
-asked `matplotlib.pyplot` (which we've shortened to `plt`) to create and display a line graph of the ITO transmittance values.
+Here we have asked asked `matplotlib.pyplot` (which we've shortened to `plt`) to create and display a line graph of the
+ITO transmittance values.
 
-At the moment the x-axis has no physical significance; it is an integer range. 
-Instead we can ask `matplotlib.pyplot` to plot a line graph of transmittance vs wavelength.
-We can also add a labelled axes and a title.
+This is a good start, but at the moment it's a flawed plot: the x-axis and y-axis are unlabelled, and the x-axis doesn't
+have any physical significance; it's just an integer range. Instead we can ask matplotlib to plot a line graph of
+transmittance vs wavelength. We can also add a labelled axes and a title:
 
 ~~~
-plt.plot(wavelengths,ITO_transmittance)
-plt.xlabel("wavelength (nm) ")
+plt.plot(wavelengths, ito_transmittance)
+plt.xlabel("Wavelength (nm) ")
 plt.ylabel("Transmittance (%)")
 plt.title("ITO transmittance")
 plt.show()
 ~~~
+{: .language-python}
 
-![](../fig/transmission_2.png)
+![](../fig/transmittance-2.png)
 
 We can easily extend this to plot multiple lines. We also each line and create a legend so we can differentiate between each material.
 
 ~~~
-plt.plot(wavelengths,ITO_transmittance,label='ITO')
-plt.plot(wavelengths,CdS_transmittance,label='CdS')
-plt.plot(wavelengths,Si_transmittance,label='Si')
-plt.plot(wavelengths,GaAs_transmittance,label='GaAs')
-plt.legend()
-plt.xlabel("wavelength (nm) ")
+plt.plot(wavelengths, ito_transmittance, label='ITO')
+plt.plot(wavelengths, cds_transmittance, label='CdS')
+plt.plot(wavelengths, si_transmittance, label='Si')
+plt.plot(wavelengths, gaas_transmittance, label='GaAs')
+
+plt.xlabel("Wavelength (nm)")
 plt.ylabel("Transmittance (%)")
+plt.legend()
 plt.show()
 ~~~
+{: .language-python}
 
-![](../fig/transmission_3.png)
+![](../fig/transmittance-3.png)
 
-### To group similar plots we use a figure and subplots
+### Using `Figure` and `Axes` objects
 
-As an alternative to having multiple lines on a single plot, you can group multiple plots in a single figure using subplots.
-This script below uses a number of new commands. The function `matplotlib.pyplot.figure()`
-creates a space into which we will place all of our plots. The parameter `figsize`
-tells Python how big to make this space. Each subplot is placed into the figure using
-its `add_subplot` method. The `add_subplot` method takes 3
-parameters. The first denotes how many total rows of subplots there are, the second parameter
-refers to the total number of subplot columns, and the final parameter denotes which subplot
-your variable is referencing (left-to-right, top-to-bottom). Each subplot is stored in a
-different variable (`axes1`, `axes2`, `axes3`, `axes4`). Once a subplot is created, the axes can
-be titled using the `set_xlabel()` command (or `set_ylabel()`).
-Here are our four plots (one for each material) in a 2x2 arrangement:
+Above, we have just called `plt.plot` repeatedly to add lines to our plot, then labelled it below. However, we can also
+create a `Figure` and an `Axes` manually, rather than using `plt.plot`. We can do this like so:
 
 ~~~
-import numpy
-import matplotlib.pyplot as plt
+fig = plt.figure()
+ax = fig.add_subplot()
+print(type(fig), type(ax))
+~~~
+{: .language-python}
 
-fig = plt.figure(figsize=(10.0, 10.0))
+~~~
+<class 'matplotlib.figure.Figure'> <class 'matplotlib.axes._axes.Axes'>
+~~~
+{: .output}
 
-axes1 = fig.add_subplot(2, 2, 1)
-axes2 = fig.add_subplot(2, 2, 2)
-axes3 = fig.add_subplot(2, 2, 3)
-axes4 = fig.add_subplot(2, 2, 4)
+We can then plot things on our new `ax` object and label it, like this:
 
-axes1.plot(wavelengths,ITO_transmittance)
-axes1.set_ylabel("Transmittance (%)")
-axes1.set_title("ITO")
+~~~
+ax.plot(wavelengths, ito_transmittance, label='ITO')
+ax.plot(wavelengths, cds_transmittance, label='CdS')
+ax.plot(wavelengths, si_transmittance, label='Si')
+ax.plot(wavelengths, gaas_transmittance, label='GaAs')
 
-axes2.plot(wavelengths,CdS_transmittance)
-axes2.set_title("CdS")
-axes2.sharey(axes1)
-
-axes3 .plot(wavelengths,Si_transmittance)
-axes3.set_xlabel("wavelength (nm) ")
-axes3.set_ylabel("Transmittance (%)")
-axes3.set_title("Si")
-
-axes4.plot(wavelengths,GaAs_transmittance)
-axes4.set_xlabel("wavelength (nm) ")
-axes4.set_title("GaAs")
-axes4.sharey(axes3)
-
-fig.tight_layout()
-
-plt.savefig('./group_transmittance.png')
+ax.set(xlabel = "Wavelength (nm)", ylabel = "Transmittance (%)")
+ax.legend()
 
 plt.show()
 ~~~
 {: .language-python}
 
-![The Previous Plots as Subplots](../fig/group_transmittance.png)
+Initially, this might seem a bit silly: it gives us exactly the same results but it takes more effort! But it turns out
+that this unlocks some more advanced features in matplotlib, like using multiple `Axes` at the same time to plot
+different things or even having multiple `Figure` objects to have entirely different pages of plots all plotting at the
+same time.
 
-The call to `tight_layout` improves the formatting (sub-plot placement) of the figure
-The call to `savefig` saves our figure to the file `group_transmittance.png`.
+If we want multiple different `Axes` objects which are related to one another, we can use the `fig.subplots()` function.
+This function lets us specify a number of rows and columns of plots that we want, and even lets us ask matplotlib to
+share the x-axes and y-axes between those plots if we'd like to. We can also use the `figsize` keyword argument to
+specify how big our page should be (this also works with `plt.figure` and various other functions).
+
+Once we have our `Axes` objects, we can use the `set` method to set their titles, x-axis labels and y-axis labels. We'll
+give each of the plots a title, and then we'll set y-axis labels on the two left-hand plots and x-axis labels on the
+two bottom plots. Then we'll call `fig.tight_layout`, which asks matplotlib to reduce the amount of space between the
+axes.
+
+Finally, instead of just having the plot in our Jupyter Notebook, we'll save the plot to a file using the `savefig`
+method, and save the file as `transmittance.png`. (We could choose a number of different file formats, including `pdf`,
+but let's use `png` for now.)
+
+~~~
+fig, ax = plt.subplots(2, 2, figsize=(10, 10), sharex="all", sharey="all")
+
+ax[0, 0].plot(wavelengths, ito_transmittance)
+ax[0, 0].set(title="ITO", ylabel="Transmittance (%)")
+
+ax[0, 1].plot(wavelengths, cds_transmittance)
+ax[0, 1].set(title="CdS")
+
+ax[1, 0].plot(wavelengths, si_transmittance)
+ax[1, 0].set(title="Si", xlabel="Wavelength (nm)", ylabel="Transmittance (%)")
+
+ax[1, 1].plot(wavelengths, gaas_transmittance)
+ax[1, 1].set(title="GaAs", xlabel="Wavelength (nm)")
+
+fig.tight_layout()
+
+fig.savefig("transmittance.png")
+~~~
+{: .language-python}
+
+![](../fig/transmittance-4.png)
+
+An interesting thing to note, here, is that `ax` is a NumPy array of `Axes` objects when we use `plt.subplots` to
+generate multiple subplots! That's why we can index it like a NumPy array.
 
 # There are many ways to plot and customise plots using matplotlib
 
-We are only touching the surface of plotting with matplotlib.
-There are hundreds of different plots, and thousands of ways to customise your plot.
-A good starting point for exploring the options is by looking online: The [official matplotlib gallery](https://matplotlib.org/2.0.2/gallery.html) and the [Python graph gallery](https://www.python-graph-gallery.com/matplotlib/) have lots of code examples.
+We are only touching the surface of plotting with matplotlib. There are hundreds of different types of plot, and
+thousands of ways to customise your plot. A good starting point for exploring the options is by looking online.
+The [official matplotlib gallery](https://matplotlib.org/stable/gallery/index) and the
+[Python graph gallery](https://www.python-graph-gallery.com/matplotlib/) have lots of code examples.
 
 > ## Scatter plots
 >
 > Scatter plots are useful for identifying the association between two variables. For example, we could measure the > speed of a car at equal intervals between 0 and 10 seconds (inclusive) as 2, 4.2, 6.1, 8.3, 9.9 m/s. Scatter plot > this data.
-> 
+>
 > > ## Solution
 > > ~~~
 > > import matplotlib.pyplot as plt
 > > import numpy as np
-> > 
+> >
 > > time = np.linspace(0,10,5)
 > > speed = np.array([2,4.2,6.1,8.3,11.2])
-> > plt.scatter(time,speed)
-> > plt.xlabel("time (s)")
-> > plt.ylabel("speed (m/s)")
+> >
+> > fig, ax = plt.subplots(1, 1)
+> > ax.scatter(time,speed)
+> > ax.set(xlabel = "time (s)", ylabel = "speed (m/s)")
 > > ~~~
 > > {: .language-python}
 > {: .solution}
@@ -199,34 +198,33 @@ A good starting point for exploring the options is by looking online: The [offic
 > > (depending on data range)
 > {: .solution}
 >
-> If we want to change this, we can use the `set_ylim(min, max)` method of each 'axes',
-> for example:
+> If we want to change this, we can use the `set_ylim(min, max)` method of each 'Axes', or use `set(ylim=(min, max))`.
+> For example:
 >
 > ~~~
-> axes3.set_ylim(0,6)
+> ax[0, 0].set(ylim = (0, 6))
 > ~~~
 > {: .language-python}
 >
-> Update your plotting code to automatically set a more appropriate scale.
+> Update your plotting code to set a different scale.
 > (Hint: you can make use of the `max` and `min` methods to help.)
 >
-> > ## Solution
+> > ## Solution 1
 > > ~~~
-> > # One method
-> > axes3.set_ylabel('min')
-> > axes3.plot(np.min(data, axis=0))
-> > axes3.set_ylim(0,6)
+> > ax[1, 1].set_ylabel('min')
+> > ax[1, 1].plot(np.min(transmittance, axis=0))
+> > ax[1, 1].set_ylim(0,6)
 > > ~~~
 > > {: .language-python}
 > {: .solution}
 >
-> > ## Solution
+> > ## Solution 2
 > > ~~~
 > > # A more automated approach
-> > min_data = np.min(data, axis=0)
-> > axes3.set_ylabel('min')
-> > axes3.plot(min_data)
-> > axes3.set_ylim(np.min(min_data), np.max(min_data) * 1.1)
+> > min_data = np.min(transmittance, axis=0)
+> > ax[1, 1].set_ylabel('min')
+> > ax[1, 1].plot(min_data)
+> > ax[1, 1].set_ylim(np.min(min_data), np.max(min_data) * 1.1)
 > > ~~~
 > > {: .language-python}
 > {: .solution}
@@ -239,19 +237,31 @@ A good starting point for exploring the options is by looking online: The [offic
 > instead of in a 2x2 arrangement.
 >
 > > ## Solution
-> > You need to adjust the following code:
+> > You need to modify the numbers in the `plt.subplots` call, and the `ax` object will now be indexed differently.
 > > ~~~
-> > import numpy
+> > import numpy as np
 > > import matplotlib.pyplot as plt
-> > 
-> > fig = plt.figure(figsize=(20.0, 5.0))
-> > 
-> > axes1 = fig.add_subplot(1, 4, 1)
-> > axes1 = fig.add_subplot(1, 4, 2)
-> > axes1 = fig.add_subplot(1, 4, 3)
-> > axes1 = fig.add_subplot(1, 4, 4)
-> > 
+> >
+> > fig, ax = plt.subplots(1, 4, figsize=(20, 5), sharex="all", sharey="all")
+> >
+> > ax[0].plot(wavelengths, ito_transmittance)
+> > ax[0].set(title="ITO", xlabel="Wavelength (nm)", ylabel="Transmittance (%)")
+> >
+> > ax[1].plot(wavelengths, cds_transmittance)
+> > ax[1].set(title="CdS", xlabel="Wavelength (nm)")
+> >
+> > ax[2].plot(wavelengths, si_transmittance)
+> > ax[2].set(title="Si", xlabel="Wavelength (nm)")
+> >
+> > ax[3].plot(wavelengths, gaas_transmittance)
+> > ax[3].set(title="GaAs", xlabel="Wavelength (nm)")
+> >
+> > fig.tight_layout()
+> >
+> > fig.savefig("transmittance_in_a_row.png")
 > > ~~~
 > > {: .language-python}
 > {: .solution}
 {: .challenge}
+
+{% include links.md %}
