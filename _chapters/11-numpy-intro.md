@@ -35,7 +35,7 @@ library if you want to do fancy things with numbers, especially if you have matr
 can import NumPy using:
 
 ~~~
-import numpy 
+import numpy
 ~~~
 {: .language-python}
 
@@ -68,7 +68,7 @@ import numpy as np
 
 ## The `loadtxt` function is used to read in .csv data
 
-To load the data file we can use the expression `np.loadtxt(...)`. This is a [function call]({{ page.root }}/reference/#function-call)
+To load the data file we can use the expression `np.loadtxt(...)`. This is a function call
 that asks Python to run the function `loadtxt` which
 belongs to the `numpy` library.
 
@@ -92,7 +92,7 @@ when there's nothing after the decimal point.
 
 ### What is the meaning of this data?
 
-This data we have read in is transmittance data from a UV-Vis experiment. When light interacts with a medium some of it will be transmitted, reflected or absorbed. Transmittance is the intensity of the transmitted radiation leaving the medium, normalised by the intensity of the radiation entering the medium. As such it is usually expressed as a percentage. 
+This data we have read in is transmittance data from a UV-Vis experiment. When light interacts with a medium some of it will be transmitted, reflected or absorbed. Transmittance is the intensity of the transmitted radiation leaving the medium, normalised by the intensity of the radiation entering the medium. As such it is usually expressed as a percentage.
 The rows contain the data for each wavelength,
 and the columns contain the data for different materials.
 
@@ -177,7 +177,7 @@ print(type(data))
 The output tells us that `data` currently refers to
 a n-dimensional array, the functionality for which is provided by the `numpy` library.
 
-An array is a central data structure of the NumPy library. 
+An array is a central data structure of the NumPy library.
 columns of potentially different types. An array is a grid of values that can be indexed in various ways.
 The elements are all of the same type, referred to as the array dtype.
 
@@ -187,8 +187,8 @@ The elements are all of the same type, referred to as the array dtype.
 > A NumPy array holds on a single type of data, whilst lists can hold elements of different types.
 > This makes NumPy more efficient in memory usage.
 > It also makes it quicker to iterate through a NumPy array and manipulate elements in the array.
-> Arrays are more suited to mathematical tasks as the operations are element-by-element. 
-> For example, what happens when we multiply a list by a integer? 
+> Arrays are more suited to mathematical tasks as the operations are element-by-element.
+> For example, what happens when we multiply a list by a integer?
 > Is this what we would expect to see when working with vectors?
 {: .callout}
 
@@ -208,8 +208,7 @@ print(data.dtype)
 ~~~
 {: .output}
 
-This tells us that the NumPy array's elements are
-[floating-point numbers]({{ page.root }}/reference/#floating-point number).
+This tells us that the NumPy array's elements are floating-point numbers.
 
 ## Extra information about an array are stored as attributes
 
@@ -217,7 +216,7 @@ When we
 created the variable `data` to store our absorption data, we didn't just create the array; we also
 created information about the array, called attributes. This extra information describes `data` in the same way an adjective describes a noun.
 
-For example, `data.shape` is an attribute of `data` which describes the dimensions of `data`. 
+For example, `data.shape` is an attribute of `data` which describes the dimensions of `data`.
 
 ~~~
 print(data.shape)
@@ -229,7 +228,7 @@ print(data.shape)
 ~~~
 {: .output}
 
-The output tells us that the `data` array variable contains 11 rows and 1301 columns. 
+The output tells us that the `data` array variable contains 11 rows and 1301 columns.
 
 Note that we use the same
 dotted notation for the attributes of variables that we use for the functions in libraries because
@@ -314,7 +313,7 @@ from scipy.constants import g
 v_0 = 0.0    # Initial velocity in metres per second
 velocity_array = np.zeros(50)    # Empty array to hold calculated values
 
-for index, time in enumerate(times): 
+for index, time in enumerate(times):
        velocity_array[index] = v_0 + g * time
 ~~~
 {: .language-python}
@@ -322,7 +321,7 @@ for index, time in enumerate(times):
 Finally, we can use `np.around` to round the calculated velocities to 2 decimal places.
 
 ~~~
-np.around(velocity_array, decimals=2) 
+np.around(velocity_array, decimals=2)
 ~~~
 {: .language-python}
 
@@ -347,10 +346,10 @@ with np.printoptions(precision=2, suppress=True):
 
 > ## Creating two-dimensional Numpy arrays
 >
-> Create a two-dimensional velocity with 4 rows and 5000 columns. Each row corresponds to a different starting 
-> velocity value 
-> (-10,0,10,20 m/s) and each column corresponds to an evenly spaced point in time (between 0 and 100 seconds 
-> inclusive). Use two nested for loops to iterate through the array and populate each element with the corresponding 
+> Create a two-dimensional velocity with 4 rows and 5000 columns. Each row corresponds to a different starting
+> velocity value
+> (-10,0,10,20 m/s) and each column corresponds to an evenly spaced point in time (between 0 and 100 seconds
+> inclusive). Use two nested for loops to iterate through the array and populate each element with the corresponding
 > velocity for that particular starting velocity and time.
 >
 > > ## Solution
@@ -364,16 +363,16 @@ with np.printoptions(precision=2, suppress=True):
 > > velocity_array = np.zeros((4,5000)) # empty array to hold calculated values
 > >
 > > for i, v_0 in enumerate(v_0_array):
-> >  for j,time in enumerate(times): 
+> >  for j,time in enumerate(times):
 > >       velocity_array[i,j] = v_0 + g*time
 > > ~~~
 > > {: .python}
 > {: .solution}
 >
-> For loops can be computationally inefficient. To speed up this calculation we can make use of vectorized 
+> For loops can be computationally inefficient. To speed up this calculation we can make use of vectorized
 > operations in np. Use [Numpy operations](https://np.org/doc/stable/user/quickstart.html#basic-operations) and [broadcasting](https://np.org/doc/stable/user/basics.broadcasting.html) to re-write this code so it executes faster. To measure the
-> execution 
-> time you can use the 
+> execution
+> time you can use the
 > [`%%timeit` Jupyter magic command](https://ipython.readthedocs.io/en/stable/interactive/magics.html#magic-timeit).
 >
 > > ## Solution
@@ -388,8 +387,8 @@ with np.printoptions(precision=2, suppress=True):
 > > ~~~
 > > {: .python}
 > {: .solution}
-> 
-> Note that the `v_0` array in the example code above is transposed to allow 
+>
+> Note that the `v_0` array in the example code above is transposed to allow
 > [Numpy broadcasting](https://np.org/doc/stable/user/basics.broadcasting.html) between
 > two differently shaped arrays
 {: .challenge}
@@ -397,11 +396,11 @@ with np.printoptions(precision=2, suppress=True):
 > ## Python round vs Numpy round.
 >
 > Why will the following code produce an error?
-> 
+>
 > ~~~
 > import numpy
 > import math
-> 
+>
 > x = np.array([2,6,7])
 > print(math.sqrt(x))
 > ~~~
@@ -409,11 +408,11 @@ with np.printoptions(precision=2, suppress=True):
 >
 > > ## Solution
 > >
-> > This code will produce an error because `math.sqrt` can only take the square root of python scalars 
-> > (integers or floats) - it can't take a Numpy array as an argument. 
-> > To find the square root of elements in an array we must use `np.sqrt`. 
-> > Numpy takes the square root 
+> > This code will produce an error because `math.sqrt` can only take the square root of python scalars
+> > (integers or floats) - it can't take a Numpy array as an argument.
+> > To find the square root of elements in an array we must use `np.sqrt`.
+> > Numpy takes the square root
 > > [element-wise](https://scipy-lectures.org/intro/numpy /operations.html#elementwise-operations).
-> > 
+> >
 > {: .solution}
 {: .challenge}

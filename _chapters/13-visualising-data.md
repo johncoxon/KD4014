@@ -162,8 +162,8 @@ plt.show()
 
 ![The Previous Plots as Subplots](../fig/group_transmittance.png)
 
-The [call]({{ page.root }}/reference/#function-call) to `tight_layout` improves the formatting (sub-plot placement) of the figure
-The [call]({{ page.root }}/reference/#function-call) to `savefig` saves our figure to the file `group_transmittance.png`.
+The call to `tight_layout` improves the formatting (sub-plot placement) of the figure
+The call to `savefig` saves our figure to the file `group_transmittance.png`.
 
 # There are many ways to plot and customise plots using matplotlib
 
