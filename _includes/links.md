@@ -3,6 +3,7 @@
 [CC BY 4.0 licence]: https://creativecommons.org/licenses/by/4.0/
 [JSON]: https://www.json.org/json-en.html
 [Jupyter]: https://jupyter.org/
+[LaTeX]: https://learn.overleaf.com/path/novice-learning-path
 [Markdown]: https://en.wikipedia.org/wiki/Markdown
 [MIT licence]: https://opensource.org/licenses/mit-license.html
 [NumPy]: https://docs.scipy.org/doc/numpy/

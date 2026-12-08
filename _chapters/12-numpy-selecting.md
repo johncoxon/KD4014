@@ -1,12 +1,12 @@
 ---
-title: "Retrieving data from NumPy arrays"
+title: "Retrieving data from [NumPy] arrays"
 teaching: 20
 exercises: 20
 questions:
-- "How can I select data from a NumPy array?"
+- "How can I select data from a [NumPy] array?"
 objectives:
-- "Index a two-dimensional NumPy array."
-- "Select columns from a two-dimensional NumPy array."
+- "Index a two-dimensional [NumPy] array."
+- "Select columns from a two-dimensional [NumPy] array."
 keypoints:
 - "All the indexing and slicing that we've used on lists and strings also works on arrays."
 - "Use `array[x, y]` to select a single element from a 2D array."
@@ -16,7 +16,7 @@ keypoints:
 ## All the indexing and slicing that we've used on lists and strings also works on arrays.
 
 [In an earlier chapter]({{ page.root }}/05-lists) we saw how to slice and index a one-dimensional Python list.
-Selecting data from a multi-dimensional NumPy array is similar, but now we must provide indices or slices for each axis.
+Selecting data from a multi-dimensional [NumPy] array is similar, but now we must provide indices or slices for each axis.
 
 ## Use `array[x, y]` to select a single element from a 2D array
 
@@ -79,7 +79,7 @@ with np.printoptions(precision=2, suppress=True):
 ~~~
 {: .output}
 
-(If we wanted to print the whole array, we could add `threshold=2000` to our `np.printoptions`: this would tell NumPy
+(If we wanted to print the whole array, we could add `threshold=2000` to our `np.printoptions`: this would tell [NumPy]
 not to trim arrays smaller than 2000 entries long.)
 
 We have to specify two indices/slices (separated by a comma) as this is a two dimensional array (with rows and columns).
@@ -120,7 +120,7 @@ gaas_transmittance = transmittance[:, 3]
 
 ## Stacking Arrays
 
-Arrays can be concatenated and stacked on top of one another, using NumPy's `vstack` and `hstack` functions for vertical
+Arrays can be concatenated and stacked on top of one another, using [NumPy]'s `vstack` and `hstack` functions for vertical
 and horizontal stacking, respectively.
 
 ~~~
@@ -193,7 +193,7 @@ C =
 >
 > > ## Solution 2
 > >
-> > An alternative way to achieve the same result is to use NumPy's
+> > An alternative way to achieve the same result is to use [NumPy]'s
 > > delete function to remove the second column of A.
 > >
 > > ~~~

@@ -244,8 +244,8 @@ print(ITO_reflectance)
 
 ## There are Numpy functions for statistical analysis
 
-Often, we want to do more than add, subtract, multiply, and divide array elements. NumPy knows how
-to do more complex operations, too. If we want to find the average absorption for all samples across all wavelengths, for example, we can ask NumPy to compute `data`'s mean value:
+Often, we want to do more than add, subtract, multiply, and divide array elements. [NumPy] knows how
+to do more complex operations, too. If we want to find the average absorption for all samples across all wavelengths, for example, we can ask [NumPy] to compute `data`'s mean value:
 
 ~~~
 print(np.mean(ITO_transmittance))

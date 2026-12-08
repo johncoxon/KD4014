@@ -3,11 +3,11 @@ title: Running your Code as a Python Script
 teaching: 15
 exercises: 25
 questions:
-- "How can I export my Jupyter notebook as a Python script?"
+- "How can I export my [Jupyter] notebook as a Python script?"
 - "How do I run a Python script?"
 - "How can I pass an argument to my script?"
 objectives:
-- "Export a Jupyter notebook to a Python script"
+- "Export a [Jupyter] notebook to a Python script"
 - "Run a Python script using the terminal"
 - "Write a Python script which takes a command line argument"
 keypoints:
@@ -18,9 +18,9 @@ keypoints:
 ---
 
 In the previous lessons we wrote some code for plotting the average, maximum and mean of the absorption.
-If you wanted to share this script with other researchers you may want to export this code cell as a plain text file. You can then send the file in an email or - even better - publish it on a website like [Github](https://github.com) or [Gitlab](https://gitlab.com). Plain text can be easier to version control than Jupyter Notebooks, although there are a growing number of tools (example [nbdime](https://github.com/jupyter/nbdime)) which are designed to make the version control of Jupyter Notebooks easier.
+If you wanted to share this script with other researchers you may want to export this code cell as a plain text file. You can then send the file in an email or - even better - publish it on a website like [Github](https://github.com) or [Gitlab](https://gitlab.com). Plain text can be easier to version control than [Jupyter] Notebooks, although there are a growing number of tools (example [nbdime](https://github.com/jupyter/nbdime)) which are designed to make the version control of [Jupyter] Notebooks easier.
 
-To convert the code in your Jupyter Notebook cell into a plain text `.py` file there are two options:
+To convert the code in your [Jupyter] Notebook cell into a plain text `.py` file there are two options:
 
 - Option one:
 	- copy the code cell
@@ -81,7 +81,7 @@ plt.show()
 
 > ## Exporting a complete Notebook
 >
-> If you want to export all the code in a Jupyter Notebook
+> If you want to export all the code in a [Jupyter] Notebook
 > you'll need to execute the following command
 > from the terminal.
 >

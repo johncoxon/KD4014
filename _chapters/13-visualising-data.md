@@ -28,7 +28,7 @@ import matplotlib
 
 Everytime we use a function from this library -- say the `plot` function -- we need to prepend it with the library name
 `matplotlib.pyplot`. Typing `matplotlib.pyplot.plot` many times is quite repetative and can lead easily to typographical
-mistakes. Instead we can import the library with a shortened nickname, as we did with NumPy.
+mistakes. Instead we can import the library with a shortened nickname, as we did with [NumPy].
 
 ~~~
 import matplotlib.pyplot as plt
@@ -132,7 +132,7 @@ give each of the plots a title, and then we'll set y-axis labels on the two left
 two bottom plots. Then we'll call `fig.tight_layout`, which asks matplotlib to reduce the amount of space between the
 axes.
 
-Finally, instead of just having the plot in our Jupyter Notebook, we'll save the plot to a file using the `savefig`
+Finally, instead of just having the plot in our [Jupyter] Notebook, we'll save the plot to a file using the `savefig`
 method, and save the file as `transmittance.png`. (We could choose a number of different file formats, including `pdf`,
 but let's use `png` for now.)
 
@@ -159,8 +159,8 @@ fig.savefig("transmittance.png")
 
 ![](../fig/transmittance-4.png)
 
-An interesting thing to note, here, is that `ax` is a NumPy array of `Axes` objects when we use `plt.subplots` to
-generate multiple subplots! That's why we can index it like a NumPy array.
+An interesting thing to note, here, is that `ax` is a [NumPy] array of `Axes` objects when we use `plt.subplots` to
+generate multiple subplots! That's why we can index it like a [NumPy] array.
 
 # There are many ways to plot and customise plots using matplotlib
 

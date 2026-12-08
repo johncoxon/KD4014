@@ -20,7 +20,7 @@ keypoints:
 * [SciPy](https://scipy.org) is a rich collection of scientific utilities.
     It is also the name of [a series of annual conferences](https://conference.scipy.org/).
 
-* [Jupyter] is the home of the Jupyter Notebook.
+* [Jupyter] is the home of the [Jupyter] Notebook.
 
 * [Pandas] is the home of the Pandas data library which is useful when processing larger, more complex data files.
 

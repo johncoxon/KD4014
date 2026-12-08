@@ -6,7 +6,7 @@ questions:
 - "What is a Numpy array and when is it useful?"
 - "How can I import and clean data in Python?"
 objectives:
-- "Read tabular data from a file into a program using `NumPy`"
+- "Read tabular data from a file into a program using [NumPy]"
 - "Describe the key features and use-cases of a Numpy n-dimensional array"
 - "Clean data for easier file parsing"
 - "Save data to a file"
@@ -14,11 +14,11 @@ objectives:
 - "Create an automatic counter within a FOR loop"
 - "Iterate through 1d and 2d Numpy arrays"
 keypoints:
-- "Use the NumPy library to work with numerical data in Python"
+- "Use the [NumPy] library to work with numerical data in Python"
 - "The `np.loadtxt` function is used to read in .csv data"
 - "Built-in Python functions can be used to read file headings"
 - "To save the data to memory we can assign it to a variable"
-- "An array is a central data structure of the NumPy library"
+- "An array is a central data structure of the [NumPy] library"
 - "Extra information about an array are stored as attributes"
 - "The `npsavetxt` function is used to write data to a file"
 - "`np.linspace` generates evenly spaced numbers over a given interval"
@@ -29,20 +29,20 @@ keypoints:
 
 In this tutorial we will use [NumPy] to read in experimental data.
 In order to load this data, we need to access
-(`import` in Python terminology) a library called NumPy. In general you should use this
+(`import` in Python terminology) a library called [NumPy]. In general you should use this
 library if you want to do fancy things with numbers, especially if you have matrices or arrays. We
-can import NumPy using:
+can import [NumPy] using:
 
 ~~~
 import numpy
 ~~~
 {: .language-python}
 
-> ## NumPy or Pandas?
+> ## [NumPy] or Pandas?
 >
 > Another common Python package for working with 2-dimensional tabular data is [Pandas]. If you have heterogeneous data
 > -- columns with different data-types (strings and floats for example) -- Pandas might be a good choice. If you are
-> applying mathematical operations to multi-dimensional arrays, Numpy is a good choice. NumPy typically consumes less
+> applying mathematical operations to multi-dimensional arrays, Numpy is a good choice. [NumPy] typically consumes less
 > memory than Pandas, but this only becomes noticeable for very large arrays. For relatively small 2-dimensional table
 > of floats, either will work well.
 {: .callout}
@@ -50,7 +50,7 @@ import numpy
 > ## Scientists Dislike Typing
 >
 > You will see that [a lot of example code online](http://www.scipy.org/getting-started.html#an-example-script) uses a
-> shortcut to import NumPy, like this: `import numpy as np`. If you ever see Python code online using a NumPy function
+> shortcut to import [NumPy], like this: `import numpy as np`. If you ever see Python code online using a [NumPy] function
 > with `np` (for example, `np.loadtxt(...)`), it's because they've used this shortcut. Because this is so widely used,
 > we will use this convention throughout the rest of the course, so write:
 {: .callout}
@@ -64,7 +64,7 @@ import numpy as np
 ## The `loadtxt` function is used to read in .csv data
 
 To load the data file we can use the expression `np.loadtxt(...)`. This is a function call that asks Python to run the
-function `loadtxt` which belongs to the NumPy library.
+function `loadtxt` which belongs to the [NumPy] library.
 
 ~~~
 np.loadtxt("transmittance.csv", delimiter=",", skiprows=1)
@@ -79,7 +79,7 @@ when there's nothing after the decimal point.
 Here, `np.loadtxt` has three arguments:
 1. The name of the file we want to read.
 2. The delimiter which separates data values in the file.
-3. The number of rows to skip when reading the file. (The first row contains column names, and so we ask NumPy to skip
+3. The number of rows to skip when reading the file. (The first row contains column names, and so we ask [NumPy] to skip
    this.)
 
 
@@ -111,7 +111,7 @@ What does the `with` do? This is a _context manager_. In this case, it opens the
 `f`, but only for the part that's indented below the `with` statement. The file is closed once we stop indenting our
 code. This means we don't have to worry about files staying open in RAM and slowing our computer down.
 
-Note that `open` and `readline` are *not* in the NumPy library - they are just built-in Python functions.
+Note that `open` and `readline` are *not* in the [NumPy] library - they are just built-in Python functions.
 
 Also note that when you get the output above, there may be some rogue characters that are a relic from the file that
 originally held these data. To remove these characters we can specify the `encoding` keyword:
@@ -152,7 +152,7 @@ print(transmittance)
 ~~~
 {: .language-python}
 
-## An array is a central data structure of the NumPy library
+## An array is a central data structure of the [NumPy] library
 
 First, let's ask what type of thing `transmittance` refers to:
 
@@ -167,22 +167,22 @@ print(type(transmittance))
 {: .output}
 
 The output tells us that `transmittance` currently refers to a n-dimensional array, the functionality for which is
-provided by the NumPy library.
+provided by the [NumPy] library.
 
-An array is a central data structure of the NumPy library. An array is a grid of values that can be indexed in various
+An array is a central data structure of the [NumPy] library. An array is a grid of values that can be indexed in various
 ways. The elements are all of the same type, referred to as the array dtype.
 
 > ## Arrays vs lists
 >
-> You may wonder why we care about Numpy arrays, when we already have Python lists. A NumPy array holds on a single type
-> of data, whilst lists can hold elements of different types. This makes NumPy more efficient in memory usage. It also
-> makes it quicker to iterate through a NumPy array and manipulate elements in the array. Arrays are more suited to
+> You may wonder why we care about Numpy arrays, when we already have Python lists. A [NumPy] array holds on a single type
+> of data, whilst lists can hold elements of different types. This makes [NumPy] more efficient in memory usage. It also
+> makes it quicker to iterate through a [NumPy] array and manipulate elements in the array. Arrays are more suited to
 > mathematical tasks as the operations are element-by-element. For example, what happens when we multiply a list by a
 > integer? Is this what we would expect to see when working with vectors?
 {: .callout}
 
-The `type` function tells us that a variable is a NumPy array but won't tell you the type of thing inside the array.
-To find out the type of the data contained in the NumPy array we can print the `dtype` attribute.
+The `type` function tells us that a variable is a [NumPy] array but won't tell you the type of thing inside the array.
+To find out the type of the data contained in the [NumPy] array we can print the `dtype` attribute.
 
 ~~~
 print(transmittance.dtype)
@@ -194,7 +194,7 @@ print(transmittance.dtype)
 ~~~
 {: .output}
 
-This tells us that the NumPy array's elements are floating-point numbers.
+This tells us that the [NumPy] array's elements are floating-point numbers.
 
 ## Extra information about an array are stored as attributes
 
@@ -219,7 +219,7 @@ part-and-whole relationship.
 
 ## The `savetxt` function is used to write data to a file
 
-If we want to save a file with clean header data (without the unicode) we can use the NumPy `savetxt` function:
+If we want to save a file with clean header data (without the unicode) we can use the [NumPy] `savetxt` function:
 
 ~~~
 np.savetxt("transmittance_cleaned.csv", transmittance, header=header)
@@ -243,8 +243,8 @@ print(header)
 Note that Numpy has inserted a `#` at the start of the header line to indicate that it is a comment and should be
 ignored. However, there are some issues with the new file:
 
-1. NumPy has inserted a blank line with a `#` in front of it.
-2. NumPy has also written the file without commas separating each data value, which means that this is no longer a
+1. [NumPy] has inserted a blank line with a `#` in front of it.
+2. [NumPy] has also written the file without commas separating each data value, which means that this is no longer a
    valid `csv` file. `csv` stands for Comma Separated Values, and so they're inherent to the filetype!
 3. The numbers are no longer as easily readable. Open `transmittance.csv` and `transmittance_cleaned.csv` and compare:
    the latter file is harder to interpret than the former.
@@ -256,10 +256,10 @@ header.replace("\n", "")
 ~~~
 {: .language-python}
 
-Point 2 is happening because we haven't told NumPy what delimiter to use. We can tell it to use a comma in the same way
+Point 2 is happening because we haven't told [NumPy] what delimiter to use. We can tell it to use a comma in the same way
 we did with `np.loadtxt`.
 
-Point 3 is happening because we haven't told NumPy how to format our numbers in the file. We can format the numbers
+Point 3 is happening because we haven't told [NumPy] how to format our numbers in the file. We can format the numbers
 with [format specifications](https://docs.python.org/3/library/string.html#formatspec). While there are _lots_ of
 options here, the key ones are `X.Yf` and `Xd`. In these, `X` is the number of numbers you want before the decimal place
 and `Y` is the number afterwards: `f` refers to a `float` format and `d` refers to an integer format.
@@ -282,9 +282,9 @@ np.loadtxt("transmittance_cleaned.csv", delimiter=",")
 
 ## Create an array for storing data yet-to-be-generated using `np.zeros`
 
-In the previous example we imported data from a file as a Numpy array. However it may be that we want to create a NumPy
+In the previous example we imported data from a file as a Numpy array. However it may be that we want to create a [NumPy]
 array which stores calculation data that is generated within the code itself. For example, we may want to calculate the
-velocity of a ball at 50 points in time between 0 and 10 seconds inclusive. First we create an empty NumPy array with
+velocity of a ball at 50 points in time between 0 and 10 seconds inclusive. First we create an empty [NumPy] array with
 the correct dimensions:
 
 ~~~
@@ -350,7 +350,7 @@ np.around(velocity_array, decimals=2)
 
 Although this approach generates the correct velocity values, we can use [Numpy operations] to write more readable code in fewer lines. This will be explored further in the following question.
 
-We can also use `np.printoptions`, which might work better. This is another _context manager_, which in this case changes the way NumPy prints arrays but only for the lines that are indented under the `with` statement.
+We can also use `np.printoptions`, which might work better. This is another _context manager_, which in this case changes the way [NumPy] prints arrays but only for the lines that are indented under the `with` statement.
 ~~~
 with np.printoptions(precision=2, suppress=True):
     print(velocity_array)
@@ -396,7 +396,7 @@ with np.printoptions(precision=2, suppress=True):
 > operations in np. Use [Numpy operations](https://np.org/doc/stable/user/quickstart.html#basic-operations) and [broadcasting](https://np.org/doc/stable/user/basics.broadcasting.html) to re-write this code so it executes faster. To measure the
 > execution
 > time you can use the
-> [`%%timeit` Jupyter magic command](https://ipython.readthedocs.io/en/stable/interactive/magics.html#magic-timeit).
+> [`%%timeit` [Jupyter] magic command](https://ipython.readthedocs.io/en/stable/interactive/magics.html#magic-timeit).
 >
 > > ## Solution
 > >
