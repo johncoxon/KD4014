@@ -239,7 +239,6 @@ Or use [named links][data_carpentry].
 > > 3. Write up.
 > > 4. Publish.
 > > ~~~
-> > {: .language-markdown}
 > {: .solution}
 {: .challenge}
 
@@ -286,7 +285,6 @@ Or use [named links][data_carpentry].
 > > ~~~
 > > x = 6 * 7 + 12 print(x)
 > > ~~~
-> > {: .language-markdown}
 > {: .solution}
 {: .challenge}
 
