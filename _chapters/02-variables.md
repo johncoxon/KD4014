@@ -18,10 +18,10 @@ keypoints:
 ---
 ## Use variables to store values.
 
-*   Variables are names for values.
-*   In Python the `=` symbol assigns the value on the right to the name on the left.
-*   The variable is created when a value is assigned to it.
-*   Here, Python assigns an age to a variable `age`
+* Variables are names for values.
+* In Python the `=` symbol assigns the value on the right to the name on the left.
+* The variable is created when a value is assigned to it.
+* Here, Python assigns an age to a variable `age`
     and a name in quotes to a variable `first_name`.
 
 ~~~
@@ -30,19 +30,19 @@ first_name = 'Ahmed'
 ~~~
 {: .python}
 
-*   Variable names
+* Variable names
     * can **only** contain letters, digits, and underscore `_` (typically used to separate words in long variable names)
     * cannot start with a digit
-*   Variable names that start with underscores like `__alistairs_real_age` have a special meaning
+* Variable names that start with underscores like `__alistairs_real_age` have a special meaning
     so we won't do that until we understand the convention.
 
 ## Use `print` to display values.
 
-*   Python has a built-in function called `print` that prints things as text.
-*   Call the function (i.e., tell Python to run it) by using its name.
-*   Provide values to the function (i.e., the things to print) in parentheses.
-*   To add a string to the printout, wrap the string in single or double quotes.
-*   The values passed to the function are called 'arguments'
+* Python has a built-in function called `print` that prints things as text.
+* Call the function (i.e., tell Python to run it) by using its name.
+* Provide values to the function (i.e., the things to print) in parentheses.
+* To add a string to the printout, wrap the string in single or double quotes.
+* The values passed to the function are called 'arguments'
 
 ~~~
 print(first_name, 'is', age, 'years old')
@@ -53,14 +53,14 @@ Ahmed is 42 years old
 ~~~
 {: .output}
 
-*   `print` automatically puts a single space between items to separate them.
-*   And wraps around to a new line at the end.
+* `print` automatically puts a single space between items to separate them.
+* And wraps around to a new line at the end.
 
 ## Variables must be created before they are used.
 
-*   If a variable doesn't exist yet, or if the name has been mis-spelled,
+* If a variable doesn't exist yet, or if the name has been mis-spelled,
     Python reports an error.
-    *   Unlike some languages, which "guess" a default value.
+    * Unlike some languages, which "guess" a default value.
 
 ~~~
 print(last_name)
@@ -76,8 +76,8 @@ NameError: name 'last_name' is not defined
 ~~~
 {: .error}
 
-*   The last line of an error message is usually the most informative.
-*   We will look at error messages in detail [later]({{ page.root }}/15-scope/#reading-error-messages).
+* The last line of an error message is usually the most informative.
+* We will look at error messages in detail [later]({{ page.root }}/15-scope/#reading-error-messages).
 
 > ## Variables Persist Between Cells
 >
@@ -104,8 +104,8 @@ NameError: name 'last_name' is not defined
 
 ## Variables can be used in calculations.
 
-*   We can use variables in calculations just as if they were values.
-    *   Remember, we assigned 42 to `age` a few lines ago.
+* We can use variables in calculations just as if they were values.
+    * Remember, we assigned 42 to `age` a few lines ago.
 
 ~~~
 age = age + 3
@@ -121,13 +121,13 @@ Age in three years: 45
 
 ## Python is case-sensitive.
 
-*   Python thinks that upper- and lower-case letters are different,
+* Python thinks that upper- and lower-case letters are different,
     so `Name` and `name` are different variables.
-*   There are conventions for using upper-case letters at the start of variable names so we will use lower-case letters for now.
+* There are conventions for using upper-case letters at the start of variable names so we will use lower-case letters for now.
 
 ## Use meaningful variable names.
 
-*   Python doesn't care what you call variables as long as they obey the rules
+* Python doesn't care what you call variables as long as they obey the rules
     (alphanumeric characters and the underscore).
 
 ~~~
@@ -137,8 +137,8 @@ print(ewr_422_yY, 'is', flabadab, 'years old')
 ~~~
 {: .python}
 
-*   Use meaningful variable names to help other people understand what the program does.
-*   The most important "other person" is your future self.
+* Use meaningful variable names to help other people understand what the program does.
+* The most important "other person" is your future self.
 
 > ## Swapping Values
 >

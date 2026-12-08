@@ -27,13 +27,13 @@ keypoints:
 
 ## A function may take zero or more arguments.
 
-*   We have seen some functions already --- now let's take a closer look.
-*   An *argument* is a value passed into a function.
-*   `len` takes exactly one.
-*   `int`, `str`, and `float` create a new value from an existing one.
-*   `print` takes zero or more.
-*   `print` with no arguments prints a blank line.
-    *   Must always use parentheses, even if they're empty,
+* We have seen some functions already --- now let's take a closer look.
+* An *argument* is a value passed into a function.
+* `len` takes exactly one.
+* `int`, `str`, and `float` create a new value from an existing one.
+* `print` takes zero or more.
+* `print` with no arguments prints a blank line.
+    * Must always use parentheses, even if they're empty,
         so that Python knows a function is being called.
 
 ~~~
@@ -51,10 +51,10 @@ after
 
 ## Commonly-used built-in functions include `max`, `min`, and `round`.
 
-*   Use `max` to find the largest value of one or more values.
-*   Use `min` to find the smallest.
-*   Both work on character strings as well as numbers.
-    *   "Larger" and "smaller" use (0-9, A-Z, a-z) to compare letters.
+* Use `max` to find the largest value of one or more values.
+* Use `min` to find the smallest.
+* Both work on character strings as well as numbers.
+    * "Larger" and "smaller" use (0-9, A-Z, a-z) to compare letters.
 
 ~~~
 print(max(1, 2, 3))
@@ -69,8 +69,8 @@ print(min('a', 'A', '0'))
 
 ## Every function returns something.
 
-*   Every function call produces some result.
-*   If the function doesn't have a useful result to return,
+* Every function call produces some result.
+* If the function doesn't have a useful result to return,
     it usually returns the special value `None`.
 
 ~~~
@@ -86,9 +86,9 @@ result of print is None
 
 ## Functions may only work for certain (combinations of) arguments.
 
-*   `max` and `min` must be given at least one argument.
-    *   "Largest of the empty set" is a meaningless question.
-*   And they must be given things that can meaningfully be compared.
+* `max` and `min` must be given at least one argument.
+    * "Largest of the empty set" is a meaningless question.
+* And they must be given things that can meaningfully be compared.
 
 ~~~
 print(max(1, 'a'))
@@ -101,8 +101,8 @@ TypeError: unorderable types: str() > int()
 
 ## Functions may have default values for some arguments.
 
-*   `round` will round off a floating-point number.
-*   By default, rounds to zero decimal places.
+* `round` will round off a floating-point number.
+* By default, rounds to zero decimal places.
 
 ~~~
 round(3.712)
@@ -113,7 +113,7 @@ round(3.712)
 ~~~
 {: .output}
 
-*   We can specify the number of decimal places we want.
+* We can specify the number of decimal places we want.
 
 ~~~
 round(3.712, 1)
@@ -126,7 +126,7 @@ round(3.712, 1)
 
 ## Use the built-in function `help` to get help for a function.
 
-*   Every built-in function has online documentation.
+* Every built-in function has online documentation.
 
 ~~~
 help(round)
@@ -147,7 +147,7 @@ round(...)
 ## (The Jupyter Notebook has an alternative way to access function descriptions)
 
 
-*    Type a function name with a question mark after it.
+*  Type a function name with a question mark after it.
 
 ~~~
 round?
@@ -157,7 +157,7 @@ round?
 
 ## Python reports a syntax error when it can't understand the source of a program.
 
-*   Won't even try to run the program if it can't be parsed.
+* Won't even try to run the program if it can't be parsed.
 
 ~~~
 
@@ -180,7 +180,7 @@ SyntaxError: invalid syntax
 ~~~
 {: .error}
 
-*   Look more closely at the error message:
+* Look more closely at the error message:
 
 ~~~
 print("hello world"
@@ -194,13 +194,13 @@ SyntaxError: unexpected EOF while parsing
 ~~~
 {: .error}
 
-*   The message indicates a problem on first line of the input ("line 1").
-    *   In this case the "ipython-input" section of the file name tells us that
+* The message indicates a problem on first line of the input ("line 1").
+    * In this case the "ipython-input" section of the file name tells us that
         we are working with input into IPython,
         the Python interpreter used by the Jupyter Notebook.
-*   The `-6-` part of the filename indicates that
+* The `-6-` part of the filename indicates that
     the error occurred in cell 6 of our Notebook.
-*   Next is the problematic line of code,
+* Next is the problematic line of code,
     indicating the problem with a `^` pointer.
 
 ## Python reports a runtime error when something goes wrong while a program is executing.
@@ -215,7 +215,7 @@ NameError: name 'aege' is not defined
 ~~~
 {: .error}
 
-*   Fix syntax errors by reading the source and runtime errors by tracing execution.
+* Fix syntax errors by reading the source and runtime errors by tracing execution.
 
 
 > ## What Happens When

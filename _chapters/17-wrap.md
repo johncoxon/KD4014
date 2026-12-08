@@ -12,19 +12,19 @@ keypoints:
 
 ## Python supports a large community within research.
 
-*   The [Python 3 documentation](https://docs.python.org/3/) covers the core language
+* The [Python 3 documentation](https://docs.python.org/3/) covers the core language
     and the standard library.
 
-*   [PyCon](https://pycon.org/) is the largest annual conference for the Python community.
+* [PyCon](https://pycon.org/) is the largest annual conference for the Python community.
 
-*   [SciPy](https://scipy.org) is a rich collection of scientific utilities.
+* [SciPy](https://scipy.org) is a rich collection of scientific utilities.
     It is also the name of [a series of annual conferences](https://conference.scipy.org/).
 
-*   [Jupyter] is the home of the Jupyter Notebook.
+* [Jupyter] is the home of the Jupyter Notebook.
 
-*   [Pandas] is the home of the Pandas data library which is useful when processing larger, more complex data files.
+* [Pandas] is the home of the Pandas data library which is useful when processing larger, more complex data files.
 
-*   Stack Overflow's [general Python section](http://stackoverflow.com/questions/tagged/python)
+* Stack Overflow's [general Python section](http://stackoverflow.com/questions/tagged/python)
     can be helpful,
     as can the sections on [NumPy](http://stackoverflow.com/questions/tagged/numpy),
     [SciPy](http://stackoverflow.com/questions/tagged/scipy),

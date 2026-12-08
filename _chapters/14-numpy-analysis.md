@@ -150,9 +150,9 @@ Excellent! This falls within the band gap range [reported in the literature](htt
 
 ## Numpy simplifies and speeds up array operations
 
-Arrays also know how to perform common mathematical operations on their values.  The simplest
-operations with data are arithmetic: addition, subtraction, multiplication, and division.  When you
-do such operations on arrays, the operation is done element-by-element.  Thus:
+Arrays also know how to perform common mathematical operations on their values. The simplest
+operations with data are arithmetic: addition, subtraction, multiplication, and division. When you
+do such operations on arrays, the operation is done element-by-element. Thus:
 
 ~~~
 double_ITO_transmittance = ITO_transmittance * 2.0
@@ -201,7 +201,7 @@ List comprehension syntax is compact but not as readable as the Numpy syntax. Fu
 
 If, instead of taking an array and doing arithmetic with a single value (as above), you did the
 arithmetic operation with another array of the same shape, the operation will be done on
-corresponding elements of the two arrays.  Thus:
+corresponding elements of the two arrays. Thus:
 
 ~~~
 triple_ITO_transmittance = double_ITO_transmittance + ITO_transmittance
@@ -219,11 +219,11 @@ print(triple_ITO_transmittance[:3])
 
 ~~~
 tripledata:
-[[ 2.38556340e-02  2.44810320e-02  2.51064270e-02 ...  3.00000000e+01
+[[ 2.38556340e-02  2.44810320e-02  2.51064270e-02 ... 3.00000000e+01
    3.89003241e+00  5.00009036e+00]
  [-8.07881400e-03 -7.33677000e-03 -8.08221000e-03 ... -3.67258608e-01
   -2.12232810e-02 -5.47421157e-01]
- [ 1.03191690e-02  1.11170400e-02  1.02593670e-02 ...  9.95927007e-01
+ [ 1.03191690e-02  1.11170400e-02  1.02593670e-02 ... 9.95927007e-01
    1.13159770e+00  1.06025667e-01]]
 ~~~
 {: .output}
@@ -244,8 +244,8 @@ print(ITO_reflectance)
 
 ## There are Numpy functions for statistical analysis
 
-Often, we want to do more than add, subtract, multiply, and divide array elements.  NumPy knows how
-to do more complex operations, too.  If we want to find the average absorption for all samples across all wavelengths, for example, we can ask NumPy to compute `data`'s mean value:
+Often, we want to do more than add, subtract, multiply, and divide array elements. NumPy knows how
+to do more complex operations, too. If we want to find the average absorption for all samples across all wavelengths, for example, we can ask NumPy to compute `data`'s mean value:
 
 ~~~
 print(np.mean(ITO_transmittance))
@@ -272,7 +272,7 @@ print(np.mean(data[:,1:], axis=1))
 {: .language-python}
 
 ~~~
-[850.          75.42357584  61.16855949  11.92739782   7.67069846]
+[850.         75.42357584  61.16855949  11.92739782   7.67069846]
 ~~~
 {: .output}
 

@@ -28,9 +28,9 @@ Python relies strongly on coding style, as we may notice by the indentation we a
 Python proposes a standard style through one of its first Python Enhancement Proposals (PEP), [PEP8](https://www.python.org/dev/peps/pep-0008), and highlights the importance of readability in the [Zen of Python](https://www.python.org/dev/peps/pep-0020).
 
 We may highlight some points:
-*   use clear, meaningful variable names
-*   use white-space, *not* tabs, to indent lines
-*   consistency is key
+* use clear, meaningful variable names
+* use white-space, *not* tabs, to indent lines
+* consistency is key
 
 Adhering to PEP8 makes it easier for other Python developers to read and understand your code,
 and to understand what their contributions should look like.
@@ -52,10 +52,10 @@ If the assertion is `False`, the Python interpreter raises an `AssertionError` r
 
 ## Use docstrings to provide help.
 
-*   If the first thing in a function is a character string
+* If the first thing in a function is a character string
     that is not assigned to a variable,
     Python attaches it to the function as the help documentation.
-*   Called a *docstring* (short for "documentation string").
+* Called a *docstring* (short for "documentation string").
 
 ~~~
 def calc_bulk_density(mass, volume):
@@ -75,8 +75,8 @@ calc_bulk_density(mass, volume)
 ## Use `__version__` to increase code reproducibility
 
 
-*   Code reproducibility (running the same code twice to give the same output) is more complex and difficult than you might think.
-*   One straight-forward thing you can do is print the version number for each package you import using `print(packagename.__version__)`.
+* Code reproducibility (running the same code twice to give the same output) is more complex and difficult than you might think.
+* One straight-forward thing you can do is print the version number for each package you import using `print(packagename.__version__)`.
 
 > ## Multiline Strings
 >
@@ -224,7 +224,7 @@ calc_bulk_density(mass, volume)
 > >     """
 > >     Takes input_string and generates a new string with -'s and *'s
 > >     corresponding to characters that have identical adjacent characters
-> >     or not, respectively.  Iterates through this procedure with the resultant
+> >     or not, respectively. Iterates through this procedure with the resultant
 > >     strings for the supplied number of iterations.
 > >     """
 > >     print(input_string)

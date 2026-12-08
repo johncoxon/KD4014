@@ -24,14 +24,14 @@ a new piece of equipment adds functionality to a lab space. Just like in the lab
 many libraries can sometimes complicate and slow down your programs - so we only import what we
 need for each program.
 
-*   A *library* is a collection of files (called *modules*) that contains
+* A *library* is a collection of files (called *modules*) that contains
     functions for use by other programs.
-    *   May also contain data values (e.g., numerical constants) and other things.
-    *   Library's contents are supposed to be related, but there's no way to enforce that.
-*   The [Python standard library] is an extensive suite of modules that comes
+    * May also contain data values (e.g., numerical constants) and other things.
+    * Library's contents are supposed to be related, but there's no way to enforce that.
+* The [Python standard library] is an extensive suite of modules that comes
     with Python itself.
-*   Many additional libraries are available from [PyPI] (the Python Package Index).
-*   We will see later how to write new libraries.
+* Many additional libraries are available from [PyPI] (the Python Package Index).
+* We will see later how to write new libraries.
 
 > ## Libraries and modules
 >
@@ -43,8 +43,8 @@ need for each program.
 
 ## A program must import a library module before using it.
 
-*   Use `import` to load a library module into a program's memory.
-*   We can then refer to things from the module as `module_name.thing_name`. For example, using `math`, one of the modules in the standard library:
+* Use `import` to load a library module into a program's memory.
+* We can then refer to things from the module as `module_name.thing_name`. For example, using `math`, one of the modules in the standard library:
 
 ~~~
 import math
@@ -59,7 +59,7 @@ cos(pi) is -1.0
 ~~~
 {: .output}
 
-*   You have to refer to each item with the module's name.
+* You have to refer to each item with the module's name.
 For example, `math.cos(pi)` won't work: the reference to `pi`
         doesn't somehow "inherit" the function's reference to `math`.
 
@@ -72,7 +72,7 @@ just as `loadtxt` is a function that belongs to the `numpy` library.
 
 ## Use `help` to learn about the contents of a library module.
 
-*   This works just like help for a function.
+* This works just like help for a function.
 
 ~~~
 help(math)
@@ -88,13 +88,13 @@ MODULE REFERENCE
     http://docs.python.org/3.5/library/math
 
     The following documentation is automatically generated from the Python
-    source files.  It may be incomplete, incorrect or include features that
+    source files. It may be incomplete, incorrect or include features that
     are considered implementation detail and may vary between Python
-    implementations.  When in doubt, consult the module reference at the
+    implementations. When in doubt, consult the module reference at the
     location listed above.
 
 DESCRIPTION
-    This module is always available.  It provides access to the
+    This module is always available. It provides access to the
     mathematical functions defined by the C standard.
 
 FUNCTIONS
@@ -108,8 +108,8 @@ FUNCTIONS
 
 ## Import specific items from a library module to shorten programs.
 
-*   Use `from ... import ...` to load only specific items from a library module.
-*   Then refer to them directly without library name as prefix.
+* Use `from ... import ...` to load only specific items from a library module.
+* Then refer to them directly without library name as prefix.
 
 ~~~
 from math import cos, pi
@@ -124,8 +124,8 @@ cos(pi) is -1.0
 
 ## Create an alias for a library module when importing it to shorten programs.
 
-*   Use `import ... as ...` to give a library a short *alias* while importing it.
-*   Then refer to items in the library using that shortened name.
+* Use `import ... as ...` to give a library a short *alias* while importing it.
+* Then refer to items in the library using that shortened name.
 
 ~~~
 import math as m
@@ -138,9 +138,9 @@ cos(pi) is -1.0
 ~~~
 {: .output}
 
-*   Commonly used for libraries that are frequently used or have long names.
-    *   E.g., `matplotlib` plotting library is often aliased as `mpl`.
-*   But can make programs harder to understand,
+* Commonly used for libraries that are frequently used or have long names.
+    * E.g., `matplotlib` plotting library is often aliased as `mpl`.
+* But can make programs harder to understand,
     since readers must learn your program's aliases.
 
 > ## Exploring the Math Module
@@ -224,7 +224,7 @@ cos(pi) is -1.0
 > ## Jigsaw Puzzle (Parson's Problem) Programming Example
 >
 > Rearrange the following statements so that a random
-> DNA base is printed and its index in the string.  Not all statements may be needed.  Feel free to use/add
+> DNA base is printed and its index in the string. Not all statements may be needed. Feel free to use/add
 > intermediate variables.
 >
 > ~~~

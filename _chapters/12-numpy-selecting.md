@@ -75,7 +75,7 @@ with np.printoptions(precision=2, suppress=True):
 {: .language-python}
 
 ~~~
-[ 300.  301.  302. ... 1398. 1399. 1400.]
+[ 300. 301. 302. ... 1398. 1399. 1400.]
 ~~~
 {: .output}
 

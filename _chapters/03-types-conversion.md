@@ -20,18 +20,18 @@ keypoints:
 ---
 ## Every value has a type.
 
-*   Every value in a program has a specific type.
-*   Integer (`int`): represents positive or negative whole numbers like 3 or -512.
-*   Floating point number (`float`): represents real numbers like 3.14159 or -2.5.
-*   Character string (usually called "string", `str`): text.
-    *   Written in either single quotes or double quotes (as long as they match).
-    *   The quote marks aren't printed when the string is displayed.
+* Every value in a program has a specific type.
+* Integer (`int`): represents positive or negative whole numbers like 3 or -512.
+* Floating point number (`float`): represents real numbers like 3.14159 or -2.5.
+* Character string (usually called "string", `str`): text.
+    * Written in either single quotes or double quotes (as long as they match).
+    * The quote marks aren't printed when the string is displayed.
 
 ## Use the built-in function `type` to find the type of a value.
 
-*   Use the built-in function `type` to find out what type a value has.
-*   Works on variables as well.
-    *   But remember: the *value* has the type --- the *variable* is just a label.
+* Use the built-in function `type` to find out what type a value has.
+* Works on variables as well.
+    * But remember: the *value* has the type --- the *variable* is just a label.
 
 ~~~
 print(type(52))
@@ -54,7 +54,7 @@ print(type(fitness))
 
 ## Types control what operations (or methods) can be performed on a given value.
 
-*   A value's type determines what the program can do to it.
+* A value's type determines what the program can do to it.
 
 ~~~
 print(5 - 3)
@@ -81,7 +81,7 @@ TypeError: unsupported operand type(s) for -: 'str' and 'str'
 
 ## You can use the "+" and "*" operators on strings.
 
-*   "Adding" character strings concatenates them.
+* "Adding" character strings concatenates them.
 
 ~~~
 full_name = 'Ahmed' + ' ' + 'Walsh'
@@ -93,8 +93,8 @@ Ahmed Walsh
 ~~~
 {: .output}
 
-*   Multiplying a character string by an integer _N_ creates a new string that consists of that character string repeated  _N_ times.
-    *   Since multiplication is repeated addition.
+* Multiplying a character string by an integer _N_ creates a new string that consists of that character string repeated  _N_ times.
+    * Since multiplication is repeated addition.
 
 ~~~
 separator = '=' * 10
@@ -109,7 +109,7 @@ print(separator)
 
 ## You can convert numbers to strings or vice versa when operating on them.
 
-*   Cannot add numbers and strings.
+* Cannot add numbers and strings.
 
 ~~~
 print(1 + '2')
@@ -125,8 +125,8 @@ TypeError: unsupported operand type(s) for +: 'int' and 'str'
 ~~~
 {: .error}
 
-*   Not allowed because it's ambiguous: should `1 + '2'` be `3` or `'12'`?
-*   Some types can be converted to other types by using the type name as a function.
+* Not allowed because it's ambiguous: should `1 + '2'` be `3` or `'12'`?
+* Some types can be converted to other types by using the type name as a function.
 
 ~~~
 print(1 + int('2'))
@@ -141,8 +141,8 @@ print(str(1) + '2')
 
 ## You can mix integers and floats freely in operations.
 
-*   Integers and floating-point numbers can be mixed in arithmetic.
-    *   Python 3 automatically converts integers to floats as needed. (Integer division in Python 2 will return an integer, the *floor* of the division.)
+* Integers and floating-point numbers can be mixed in arithmetic.
+    * Python 3 automatically converts integers to floats as needed. (Integer division in Python 2 will return an integer, the *floor* of the division.)
 
 ~~~
 print('half is', 1 / 2.0)
@@ -159,10 +159,10 @@ three squared is 9.0
 
 ## Variables only change value when something is assigned to them.
 
-*   If we make one cell in a spreadsheet depend on another,
+* If we make one cell in a spreadsheet depend on another,
     and update the latter,
     the former updates automatically.
-*   This does **not** happen in programming languages.
+* This does **not** happen in programming languages.
 
 ~~~
 first = 1
@@ -176,9 +176,9 @@ first is 2 and second is 5
 ~~~
 {: .output}
 
-*   The computer reads the value of `first` when doing the multiplication,
+* The computer reads the value of `first` when doing the multiplication,
     creates a new value, and assigns it to `second`.
-*   After that, `second` does not remember where it came from.
+* After that, `second` does not remember where it came from.
 
 > ## Fractions
 >
@@ -224,7 +224,7 @@ first is 2 and second is 5
 > ## Choose a Type
 >
 > What type of value (integer, floating point number, or character string)
-> would you use to represent each of the following?  Try to come up with more than one good answer for each problem.  For example, in  # 1, when would counting days with a floating point variable make more sense than using an integer?
+> would you use to represent each of the following?  Try to come up with more than one good answer for each problem. For example, in  # 1, when would counting days with a floating point variable make more sense than using an integer?
 >
 > 1. Number of days since the start of the year.
 > 2. Time elapsed from the start of the year until now in days.
@@ -405,9 +405,9 @@ first is 2 and second is 5
 > its real and imaginary parts can be accessed using *dot notation*
 > as `val.real` and `val.imag`.
 >
-> 1.  Why do you think Python uses `j` instead of `i` for the imaginary part?
-> 2.  What do you expect `1+2j + 3` to produce?
-> 3.  What do you expect '4j' to be?  What about `4 j` or `4 + j'? >
+> 1. Why do you think Python uses `j` instead of `i` for the imaginary part?
+> 2. What do you expect `1+2j + 3` to produce?
+> 3. What do you expect '4j' to be?  What about `4 j` or `4 + j'? >
 >
 > > ## Solution
 > >

@@ -16,25 +16,25 @@ keypoints:
 ---
 ## Break programs down into functions to make them easier to understand.
 
-*   Human beings can only keep a few items in working memory at a time.
-*   Understand larger/more complicated ideas by understanding and combining pieces.
-    *   Components in a machine.
-    *   Lemmas when proving theorems.
-*   Functions serve the same purpose in programs.
-    *   *Encapsulate* complexity so that we can treat it as a single "thing".
-*   Also enables *re-use*.
-    *   Write one time, use many times.
+* Human beings can only keep a few items in working memory at a time.
+* Understand larger/more complicated ideas by understanding and combining pieces.
+    * Components in a machine.
+    * Lemmas when proving theorems.
+* Functions serve the same purpose in programs.
+    * *Encapsulate* complexity so that we can treat it as a single "thing".
+* Also enables *re-use*.
+    * Write one time, use many times.
 
 ## Define a function using `def` with a name, parameters, and a block of code.
 
-*   Begin the definition of a new function with `def`.
-*   Followed by the name of the function.
-    *   Must obey the same rules as variable names.
-*   Then *parameters* in parentheses.
-    *   Empty parentheses if the function doesn't take any inputs.
-    *   We will discuss this in detail in a moment.
-*   Then a colon.
-*   Then an indented block of code.
+* Begin the definition of a new function with `def`.
+* Followed by the name of the function.
+    * Must obey the same rules as variable names.
+* Then *parameters* in parentheses.
+    * Empty parentheses if the function doesn't take any inputs.
+    * We will discuss this in detail in a moment.
+* Then a colon.
+* Then an indented block of code.
 
 ~~~
 def print_greeting():
@@ -44,9 +44,9 @@ def print_greeting():
 
 ## Defining a function does not run it.
 
-*   Defining a function does not run it.
-    *   Like assigning a value to a variable.
-*   Must call the function to execute the code it contains.
+* Defining a function does not run it.
+    * Like assigning a value to a variable.
+* Must call the function to execute the code it contains.
 
 ~~~
 print_greeting()
@@ -59,11 +59,11 @@ Hello!
 
 ## Arguments in call are matched to parameters in definition.
 
-*   Functions are most useful when they can operate on different data.
-*   Specify *parameters* when defining a function.
-    *   These become variables when the function is executed.
-    *   Are assigned the arguments in the call (i.e., the values passed to the function).
-    *   If you don't name the arguments when using them in the call, the arguments will be matched to
+* Functions are most useful when they can operate on different data.
+* Specify *parameters* when defining a function.
+    * These become variables when the function is executed.
+    * Are assigned the arguments in the call (i.e., the values passed to the function).
+    * If you don't name the arguments when using them in the call, the arguments will be matched to
 parameters in the order the parameters are defined in the function.
 
 ~~~
@@ -90,17 +90,17 @@ print_date(month=3, day=19, year=1871)
 ~~~
 {: .output}
 
-*   Via [Twitter](https://twitter.com/minisciencegirl/status/693486088963272705):
+* Via [Twitter](https://twitter.com/minisciencegirl/status/693486088963272705):
     `()` contains the ingredients for the function
     while the body contains the recipe.
 
 ## Functions may return a result to their caller using `return`.
 
-*   Use `return ...` to give a value back to the caller.
-*   May occur anywhere in the function.
-*   But functions are easier to understand if `return` occurs:
-    *   At the start to handle special cases.
-    *   At the very end, with a final result.
+* Use `return ...` to give a value back to the caller.
+* May occur anywhere in the function.
+* But functions are easier to understand if `return` occurs:
+    * At the start to handle special cases.
+    * At the very end, with a final result.
 
 ~~~
 def average(values):
@@ -129,8 +129,8 @@ None
 ~~~
 {: .output}
 
-*   Remember: [every function returns something]({{ page.root }}/04-built-in/).
-*   A function that doesn't explicitly `return` a value automatically returns `None`.
+* Remember: [every function returns something]({{ page.root }}/04-built-in/).
+* A function that doesn't explicitly `return` a value automatically returns `None`.
 
 ~~~
 result = print_date(1871, 3, 19)
@@ -288,8 +288,8 @@ result of call is: None
 > ~~~
 > {: .python}
 >
-> 1.  What does `print_date(day=1, month=2, year=2003)` print?
-> 2.  When and why is it useful to call functions this way?
+> 1. What does `print_date(day=1, month=2, year=2003)` print?
+> 2. When and why is it useful to call functions this way?
 >
 > > ## Solution
 > >
@@ -302,7 +302,7 @@ result of call is: None
 
 > ## Encapsulate of If/Print Block
 >
-> The code below will run on a label-printer for chicken eggs.  A digital scale will report a chicken egg mass (in grams) to the computer and then the computer will print a label.
+> The code below will run on a label-printer for chicken eggs. A digital scale will report a chicken egg mass (in grams) to the computer and then the computer will print a label.
 >
 > Please re-write the code so that the if-block is folded into a function.
 >
@@ -329,7 +329,7 @@ result of call is: None
 > {: .python}
 >
 >
-> The simplified program  follows.  What function definition will make it functional?
+> The simplified program  follows. What function definition will make it functional?
 >
 > ~~~
 >  # revised version
@@ -346,8 +346,8 @@ result of call is: None
 > {: .python}
 >
 >
-> 1. Create a function definition for `print_egg_label()` that will work with the revised program above.  Note, the function's return value will be significant. Sample output might be `71.23 large`.
-> 2.  A dirty egg might have a mass of more than 90 grams, and a spoiled or broken egg will probably have a mass that's less than 50 grams.  Modify your `print_egg_label()` function to account for these error conditions. Sample output could be `25 too light, probably spoiled`.
+> 1. Create a function definition for `print_egg_label()` that will work with the revised program above. Note, the function's return value will be significant. Sample output might be `71.23 large`.
+> 2. A dirty egg might have a mass of more than 90 grams, and a spoiled or broken egg will probably have a mass that's less than 50 grams. Modify your `print_egg_label()` function to account for these error conditions. Sample output could be `25 too light, probably spoiled`.
 >
 > > ## Solution
 > >
@@ -373,7 +373,7 @@ result of call is: None
 
 > ## Simulating a dynamical system
 >
-> In mathematics, a [dynamical system](https://en.wikipedia.org/wiki/Dynamical_system) is a system in which a function describes the time dependence of a point in a geometrical space.  A canonical example of a dynamical system is a system called the [logistic map](https://en.wikipedia.org/wiki/Logistic_map).
+> In mathematics, a [dynamical system](https://en.wikipedia.org/wiki/Dynamical_system) is a system in which a function describes the time dependence of a point in a geometrical space. A canonical example of a dynamical system is a system called the [logistic map](https://en.wikipedia.org/wiki/Logistic_map).
 >
 >
 > 1. Define a function called `logistic_map` that takes two inputs: `x`, representing the state of the system at time _t_, and a parameter `r`. This function should return a value representing the state of the system at time _t+1_.

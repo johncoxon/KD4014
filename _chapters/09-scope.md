@@ -14,12 +14,12 @@ keypoints:
 ---
 ## The scope of a variable is the part of a program that can 'see' that variable.
 
-*   There are only so many sensible names for variables.
-*   People using functions shouldn't have to worry about
+* There are only so many sensible names for variables.
+* People using functions shouldn't have to worry about
     what variable names the author of the function used.
-*   People writing functions shouldn't have to worry about
+* People writing functions shouldn't have to worry about
     what variable names the function's caller uses.
-*   The part of a program in which a variable is visible is called its *scope*.
+* The part of a program in which a variable is visible is called its *scope*.
 
 ~~~
 pressure = 103.9
@@ -30,13 +30,13 @@ def adjust(t):
 ~~~
 {: .python}
 
-*   `pressure` is a *global variable*.
-    *   Defined outside any particular function.
-    *   Visible everywhere.
-*   `t` and `temperature` are *local variables* in `adjust`.
-    *   Defined in the function.
-    *   Not visible in the main program.
-    *   Remember: a function parameter is a variable
+* `pressure` is a *global variable*.
+    * Defined outside any particular function.
+    * Visible everywhere.
+* `t` and `temperature` are *local variables* in `adjust`.
+    * Defined in the function.
+    * Not visible in the main program.
+    * Remember: a function parameter is a variable
         that is automatically assigned a value when the function is called.
 
 ~~~

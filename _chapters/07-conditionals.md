@@ -17,11 +17,11 @@ keypoints:
 ---
 ## Use `if` statements to control whether or not a block of code is executed.
 
-*   An `if` statement (more properly called a *conditional* statement)
+* An `if` statement (more properly called a *conditional* statement)
     controls whether some block of code is executed or not.
-*   Structure is similar to a `for` statement:
-    *   First line opens with `if` and ends with a colon
-    *   Body containing one or more statements is indented (usually by 4 spaces)
+* Structure is similar to a `for` statement:
+    * First line opens with `if` and ends with a colon
+    * Body containing one or more statements is indented (usually by 4 spaces)
 
 ~~~
 mass = 3.54
@@ -40,8 +40,8 @@ if mass > 3.0:
 
 ## Conditionals are often used inside loops.
 
-*   Not much point using a conditional when we know the value (as above).
-*   But useful when we have a collection to process.
+* Not much point using a conditional when we know the value (as above).
+* But useful when we have a collection to process.
 
 ~~~
 masses = [3.54, 2.07, 9.22, 1.86, 1.71]
@@ -58,8 +58,8 @@ for m in masses:
 
 ## Use `else` to execute a block of code when an `if` condition is *not* true.
 
-*   `else` can be used following an `if`.
-*   Allows us to specify an alternative to execute when the `if` *branch* isn't taken.
+* `else` can be used following an `if`.
+* Allows us to specify an alternative to execute when the `if` *branch* isn't taken.
 
 ~~~
 masses = [3.54, 2.07, 9.22, 1.86, 1.71]
@@ -81,10 +81,10 @@ for m in masses:
 
 ## Use `elif` to specify additional tests.
 
-*   May want to provide several alternative choices, each with its own test.
-*   Use `elif` (short for "else if") and a condition to specify these.
-*   Always associated with an `if`.
-*   Must come before the `else` (which is the "catch all").
+* May want to provide several alternative choices, each with its own test.
+* Use `elif` (short for "else if") and a condition to specify these.
+* Always associated with an `if`.
+* Must come before the `else` (which is the "catch all").
 
 ~~~
 masses = [3.54, 2.07, 9.22, 1.86, 1.71]
@@ -108,8 +108,8 @@ for m in masses:
 
 ## Conditions are tested once, in order.
 
-*   Python steps through the branches of the conditional in order, testing each in turn.
-*   So ordering matters.
+* Python steps through the branches of the conditional in order, testing each in turn.
+* So ordering matters.
 
 ~~~
 grade = 85
@@ -126,7 +126,7 @@ grade is B
 ~~~
 {: .output}
 
-*   Does *not* automatically go back and re-evaluate if values change.
+* Does *not* automatically go back and re-evaluate if values change.
 
 ~~~
 velocity = 10.0
@@ -142,7 +142,7 @@ adjusting velocity
 ~~~
 {: .output}
 
-*   Often use conditionals in a loop to "evolve" the values of variables.
+* Often use conditionals in a loop to "evolve" the values of variables.
 
 ~~~
 velocity = 10.0
@@ -203,14 +203,14 @@ final velocity: 30.0
   </tr>
 </table>
 
-*   The program must have a `print` statement *outside* the body of the loop
+* The program must have a `print` statement *outside* the body of the loop
     to show the final value of `velocity`,
     since its value is updated by the last iteration of the loop.
 
 > ## Compound Relations Using `and`, `or`, and Parentheses
 >
-> Often, you want some combination of things to be true.  You can combine
-> relations within a conditional using `and` and `or`.  Continuing the example
+> Often, you want some combination of things to be true. You can combine
+> relations within a conditional using `and` and `or`. Continuing the example
 > above, suppose you have
 >
 > ~~~
@@ -220,19 +220,19 @@ final velocity: 30.0
 > i = 0
 > for i in range(5):
 >     if mass[i] > 5 and velocity[i] > 20:
->         print("Fast heavy object.  Duck!")
+>         print("Fast heavy object. Duck!")
 >     elif mass[i] > 2 and mass[i] <= 5 and velocity[i] <= 20:
 >         print("Normal traffic")
 >     elif mass[i] <= 2 and velocity[i] <= 20:
->         print("Slow light object.  Ignore it")
+>         print("Slow light object. Ignore it")
 >     else:
->         print("Whoa!  Something is up with the data.  Check it")
+>         print("Whoa!  Something is up with the data. Check it")
 > ~~~
 > {: .python}
 >
 > Just like with arithmetic, you can and should use parentheses whenever there
-> is possible ambiguity.  A good general rule is to *always* use parentheses
-> when mixing `and` and `or` in the same condition.  That is, instead of:
+> is possible ambiguity. A good general rule is to *always* use parentheses
+> when mixing `and` and `or` in the same condition. That is, instead of:
 >
 > ~~~
 > if mass[i] <= 2 or mass[i] >= 5 and velocity[i] > 20:

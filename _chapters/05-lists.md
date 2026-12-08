@@ -24,11 +24,11 @@ keypoints:
 
 ## A list stores many values in a single structure.
 
-*   Doing calculations with a hundred variables called `pressure_001`, `pressure_002`, etc.,
+* Doing calculations with a hundred variables called `pressure_001`, `pressure_002`, etc.,
     would be at least as slow as doing them by hand.
-*   Use a *list* to store many values together.
-    *   Contained within square brackets `[...]`.
-    *   Values separated by commas `,`.
+* Use a *list* to store many values together.
+    * Contained within square brackets `[...]`.
+    * Values separated by commas `,`.
 
 ~~~
 pressures = [0.273, 0.275, 0.277, 0.275, 0.276]
@@ -51,17 +51,17 @@ print(len(pressures))
 ~~~
 {: .output}
 
-*   Nested functions are evaluated from the inside out,
+* Nested functions are evaluated from the inside out,
     just like in mathematics.
 
 ## Use an item's index to fetch it from a list.
 
-*   Each position in the list (first, second, etc.) is given a number. This
+* Each position in the list (first, second, etc.) is given a number. This
     number is called an index.
-*   Indices are numbered from 0.
-*   Use the position's index in square brackets to get the item at that
+* Indices are numbered from 0.
+* Use the position's index in square brackets to get the item at that
     position.
-*   Note that the words item and element are often used interchangeably.
+* Note that the words item and element are often used interchangeably.
 
 ~~~
 print('zeroth item of pressures:', pressures[0])
@@ -93,14 +93,14 @@ the index is how many steps we have to take from the start to get the item we wa
 
 ## Use slicing to fetch multiple items from a list.
 
-*   A part of a list is called a list slice. A list slice can be as short as a
+* A part of a list is called a list slice. A list slice can be as short as a
     single item.
-*   We take a slice by using `[start:stop]`, where `start` is replaced with the
+* We take a slice by using `[start:stop]`, where `start` is replaced with the
     index of the first item we want and `stop` is replaced with the index of
     the item just after the last item we want.
-*   Mathematically, you might say that a slice selects `[start:stop)`.
-*   The difference between stop and start is the slice's length.
-*   Taking a slice does not change the contents of the original list. Instead,
+* Mathematically, you might say that a slice selects `[start:stop)`.
+* The difference between stop and start is the slice's length.
+* Taking a slice does not change the contents of the original list. Instead,
     the slice is a copy of part of the original list.
 
 ~~~
@@ -114,7 +114,7 @@ pressures[0:3]
 
 ## Lists' values can be replaced by assigning to them.
 
-*   Use an index expression on the left of assignment to replace a value.
+* Use an index expression on the left of assignment to replace a value.
 
 ~~~
 pressures[0] = 0.265
@@ -128,7 +128,7 @@ pressures is now: [0.265, 0.275, 0.277, 0.275, 0.276]
 
 ## Appending items to a list lengthens it.
 
-*   Use `list_name.append` to add items to the end of a list.
+* Use `list_name.append` to add items to the end of a list.
 
 ~~~
 primes = [2, 3, 5]
@@ -144,13 +144,13 @@ primes has become: [2, 3, 5, 7, 9]
 ~~~
 {: .output}
 
-*   `append` is a *method* of lists.
-    *   Like a function, but tied to a particular object.
-*   Use `object_name.method_name` to call methods.
-    *   Deliberately resembles the way we refer to things in a library.
-*   We will meet other methods of lists as we go along.
-    *   Use `help(list)` for a preview.
-*   `extend` is similar to `append`, but it allows you to combine two lists.  For example:
+* `append` is a *method* of lists.
+    * Like a function, but tied to a particular object.
+* Use `object_name.method_name` to call methods.
+    * Deliberately resembles the way we refer to things in a library.
+* We will meet other methods of lists as we go along.
+    * Use `help(list)` for a preview.
+* `extend` is similar to `append`, but it allows you to combine two lists. For example:
 
 ~~~
 teen_primes = [11, 13, 17, 19]
@@ -173,8 +173,8 @@ Note that while `extend` maintains the "flat" structure of the list, appending a
 
 ## Use `del` to remove items from a list entirely.
 
-*   `del list_name[index]` removes an item from a list and shortens the list.
-*   Not a function or a method, but a statement in the language.
+* `del list_name[index]` removes an item from a list and shortens the list.
+* Not a function or a method, but a statement in the language.
 
 ~~~
 print('primes before removing last item:', primes)
@@ -190,14 +190,14 @@ primes after removing last item: [2, 3, 5, 7]
 
 ## The empty list contains no values.
 
-*   Use `[]` on its own to represent a list that doesn't contain any values.
-    *   "The zero of lists."
-*   Helpful as a starting point for collecting values
+* Use `[]` on its own to represent a list that doesn't contain any values.
+    * "The zero of lists."
+* Helpful as a starting point for collecting values
     (which we will see in the [next chapter]({{page.root}}/06-for-loops/)).
 
 ## Lists may contain values of different types.
 
-*   A single list may contain numbers, strings, and anything else.
+* A single list may contain numbers, strings, and anything else.
 
 ~~~
 goals = [1, 'Create lists.', 2, 'Extract items from lists.', 3, 'Modify lists.']
@@ -206,11 +206,11 @@ goals = [1, 'Create lists.', 2, 'Extract items from lists.', 3, 'Modify lists.']
 
 ## Character strings can be indexed and sliced like lists.
 
-*   The characters (individual letters, numbers, and so on) in a string are
+* The characters (individual letters, numbers, and so on) in a string are
     ordered. For example, the string 'AB' is not the same as 'BA'. Because of
     this ordering, we can treat the string as a list of characters.
-*   Get characters from a character string using indexes and slices in square brackets.
-*   The built-in function `len` counts the number of characters in a string.
+* Get characters from a character string using indexes and slices in square brackets.
+* The built-in function `len` counts the number of characters in a string.
 
 ~~~
 element = 'carbon'
@@ -226,7 +226,7 @@ length: 6
 ~~~
 {: .output}
 
-*   But numbers don't have a length (not even zero).
+* But numbers don't have a length (not even zero).
 
 ~~~
 print(len(52))
@@ -244,10 +244,10 @@ TypeError: object of type 'int' has no len()
 
 ## Character strings are immutable.
 
-*   You cannot change the characters in a string after it has been created.
-    *   *Immutable*: can't be changed after creation.
-    *   In contrast, lists are *mutable*: they can be modified in place.
-*   Python considers the string to be a single value with parts,
+* You cannot change the characters in a string after it has been created.
+    * *Immutable*: can't be changed after creation.
+    * In contrast, lists are *mutable*: they can be modified in place.
+* Python considers the string to be a single value with parts,
     not a collection of values.
 
 ~~~
@@ -259,13 +259,13 @@ TypeError: 'str' object does not support item assignment
 ~~~
 {: .error}
 
-*   Lists and character strings are both *collections*.
+* Lists and character strings are both *collections*.
 
 ## Indexing beyond the end of the collection is an error.
 
-*   Python reports an `IndexError` if we attempt to access a value that doesn't exist.
-    *   This is a kind of [runtime error]({{ page.root }}/05-error-messages/).
-    *   Cannot be detected as the code is parsed
+* Python reports an `IndexError` if we attempt to access a value that doesn't exist.
+    * This is a kind of [runtime error]({{ page.root }}/05-error-messages/).
+    * Cannot be detected as the code is parsed
         because the index might be calculated based on data.
 
 ~~~
@@ -318,7 +318,7 @@ IndexError: string index out of range
 > how long is the list `values[low:high]`?
 >
 > > ## Solution
-> > The list `values[low:high]` has `high - low` elements.  For example,
+> > The list `values[low:high]` has `high - low` elements. For example,
 > > `values[1:4]` has the 3 elements `values[1]`, `values[2]`, and `values[3]`.
 > > Note that the expression will only work if `high` is less than the total
 > > length of the list `values`.
@@ -340,8 +340,8 @@ IndexError: string index out of range
 > ~~~
 > {: .output}
 >
-> 1.  Explain in simple terms what `list('some string')` does.
-> 2.  What does `'-'.join(['x', 'y'])` generate?
+> 1. Explain in simple terms what `list('some string')` does.
+> 2. What does `'-'.join(['x', 'y'])` generate?
 >
 > > ## Solution
 > > 1. `list('some string')` "splits" a string into a list of its characters.
@@ -359,18 +359,18 @@ IndexError: string index out of range
 > ~~~
 > {: .python}
 >
-> 1.  How does Python interpret a negative index?
-> 2.  If a list or string has N elements,
+> 1. How does Python interpret a negative index?
+> 2. If a list or string has N elements,
 >     what is the most negative index that can safely be used with it,
 >     and what location does that index represent?
-> 3.  If `values` is a list, what does `del values[-1]` do?
-> 4.  How can you display all elements but the last one without changing `values`?
+> 3. If `values` is a list, what does `del values[-1]` do?
+> 4. How can you display all elements but the last one without changing `values`?
 >     (Hint: you will need to combine slicing and negative indexing.)
 >
 > > ## Solution
 > > The program prints `m`.
 > > 1. Python interprets a negative index as starting from the end (as opposed to
-> >    starting from the beginning).  The last element is `-1`.
+> >    starting from the beginning). The last element is `-1`.
 > > 2. The last index that can safely be used with a list of N elements is element
 > >    `-N`, which represents the first element.
 > > 3. `del values[-1]` removes the last element from the list.
@@ -389,8 +389,8 @@ IndexError: string index out of range
 > ~~~
 > {: .python}
 >
-> 1.  If we write a slice as `low:high:stride`, what does `stride` do?
-> 2.  What expression would select all of the even-numbered items from a collection?
+> 1. If we write a slice as `low:high:stride`, what does `stride` do?
+> 2. What expression would select all of the even-numbered items from a collection?
 >
 > > ## Solution
 > > The program prints

@@ -20,12 +20,12 @@ keypoints:
 ---
 ## A *for loop* executes commands once for each value in a collection.
 
-*   Doing calculations on the values in a list one by one
+* Doing calculations on the values in a list one by one
     is as painful as working with `pressure_001`, `pressure_002`, etc.
-*   A *for loop* tells Python to execute some statements once for each value in a list,
+* A *for loop* tells Python to execute some statements once for each value in a list,
     a character string,
     or some other collection.
-*   "for each thing in this group, do these operations"
+* "for each thing in this group, do these operations"
 
 ~~~
 for number in [2, 3, 5]:
@@ -33,7 +33,7 @@ for number in [2, 3, 5]:
 ~~~
 {: .python}
 
-*   This `for` loop is equivalent to:
+* This `for` loop is equivalent to:
 
 ~~~
 print(2)
@@ -42,7 +42,7 @@ print(5)
 ~~~
 {: .python}
 
-*   And the `for` loop's output is:
+* And the `for` loop's output is:
 
 ~~~
 2
@@ -53,9 +53,9 @@ print(5)
 
 ## The first line of the `for` loop must end with a colon, and the body must be indented.
 
-*   The colon at the end of the first line signals the start of a *block* of statements.
-*   Python uses indentation rather than `{}` or `begin`/`end` to show *nesting*.
-    *   Any consistent indentation is legal, but almost everyone uses four spaces.
+* The colon at the end of the first line signals the start of a *block* of statements.
+* Python uses indentation rather than `{}` or `begin`/`end` to show *nesting*.
+    * Any consistent indentation is legal, but almost everyone uses four spaces.
 
 ~~~
 for number in [2, 3, 5]:
@@ -67,7 +67,7 @@ IndentationError: expected an indented block
 ~~~
 {: .error}
 
-*   Indentation is always meaningful in Python.
+* Indentation is always meaningful in Python.
 
 ~~~
 firstName="Jon"
@@ -82,7 +82,7 @@ IndentationError: unexpected indent
 ~~~
 {: .error}
 
-*   This error can be fixed by removing the extra spaces
+* This error can be fixed by removing the extra spaces
     at the beginning of the second line.
 
 ## A `for` loop is made up of a collection, a loop variable, and a body.
@@ -93,16 +93,16 @@ for number in [2, 3, 5]:
 ~~~
 {: .python}
 
-*   The collection, `[2, 3, 5]`, is what the loop is being run on.
-*   The body, `print(number)`, specifies what to do for each value in the collection.
-*   The loop variable, `number`, is what changes for each *iteration* of the loop.
-    *   The "current thing".
+* The collection, `[2, 3, 5]`, is what the loop is being run on.
+* The body, `print(number)`, specifies what to do for each value in the collection.
+* The loop variable, `number`, is what changes for each *iteration* of the loop.
+    * The "current thing".
 
 ## Loop variables can be called anything.
 
-*   As with all variables, loop variables are:
-    *   Created on demand.
-    *   Meaningless: their names can be anything at all.
+* As with all variables, loop variables are:
+    * Created on demand.
+    * Meaningless: their names can be anything at all.
 
 ~~~
 for kitten in [2, 3, 5]:
@@ -112,8 +112,8 @@ for kitten in [2, 3, 5]:
 
 ## The body of a loop can contain many statements.
 
-*   But no loop should be more than a few lines long.
-*   Hard for human beings to keep larger chunks of code in mind.
+* But no loop should be more than a few lines long.
+* Hard for human beings to keep larger chunks of code in mind.
 
 ~~~
 primes = [2, 3, 5]
@@ -132,11 +132,11 @@ for p in primes:
 
 ## Use `range` to iterate over a sequence of numbers.
 
-*   The built-in function `range` produces a sequence of numbers.
-    *   *Not* a list: the numbers are produced on demand
+* The built-in function `range` produces a sequence of numbers.
+    * *Not* a list: the numbers are produced on demand
         to make looping over large ranges more efficient.
-*   `range(N)` is the numbers 0..N-1
-    *   Exactly the legal indices of a list or character string of length N
+* `range(N)` is the numbers 0..N-1
+    * Exactly the legal indices of a list or character string of length N
 
 ~~~
 print('a range is not a list: range(0, 3)')
@@ -154,9 +154,9 @@ a range is not a list: range(0, 3)
 
 ## The Accumulator pattern turns many values into one.
 
-*   A common pattern in programs is to:
-    1.  Initialize an *accumulator* variable to zero, the empty string, or the empty list.
-    2.  Update the variable with values from a collection.
+* A common pattern in programs is to:
+    1. Initialize an *accumulator* variable to zero, the empty string, or the empty list.
+    2. Update the variable with values from a collection.
 
 ~~~
 # Sum the first 10 integers.
@@ -171,11 +171,11 @@ print(total)
 ~~~
 {: .output}
 
-*   Read `total = total + (number + 1)` as:
-    *   Add 1 to the current value of the loop variable `number`.
-    *   Add that to the current value of the accumulator variable `total`.
-    *   Assign that to `total`, replacing the current value.
-*   We have to add `number + 1` because `range` produces 0..9, not 1..10.
+* Read `total = total + (number + 1)` as:
+    * Add 1 to the current value of the loop variable `number`.
+    * Add that to the current value of the accumulator variable `total`.
+    * Assign that to `total`, replacing the current value.
+* We have to add `number + 1` because `range` produces 0..9, not 1..10.
 
 > ## Classifying Errors
 >

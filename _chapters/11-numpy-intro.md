@@ -29,8 +29,8 @@ keypoints:
 
 In this tutorial we will use [NumPy] to read in experimental data.
 In order to load this data, we need to access
-(`import` in Python terminology) a library called NumPy.  In general you should use this
-library if you want to do fancy things with numbers, especially if you have matrices or arrays.  We
+(`import` in Python terminology) a library called NumPy. In general you should use this
+library if you want to do fancy things with numbers, especially if you have matrices or arrays. We
 can import NumPy using:
 
 ~~~
@@ -136,7 +136,7 @@ CdS transmittance and so on. Note that the `\n` denotes a newline character: it 
 
 Note that our call to `np.loadtxt` read our file but didn't save the data in memory. To do that, we need to assign the
 array to a variable. Just as we can assign a single value to a variable, we can also assign an array of values to a
-variable using the same syntax.  Let's re-run `np.loadtxt` and save the returned data:
+variable using the same syntax. Let's re-run `np.loadtxt` and save the returned data:
 
 ~~~
 transmittance = np.loadtxt("transmittance.csv", delimiter=",", skiprows=1)
@@ -358,7 +358,7 @@ with np.printoptions(precision=2, suppress=True):
 {: .language-python}
 
 ~~~
-[ 0.    2.    4.    6.    8.01 10.01 12.01 14.01 16.01 18.01 20.01 22.01
+[ 0.   2.   4.   6.   8.01 10.01 12.01 14.01 16.01 18.01 20.01 22.01
  24.02 26.02 28.02 30.02 32.02 34.02 36.02 38.03 40.03 42.03 44.03 46.03
  48.03 50.03 52.04 54.04 56.04 58.04 60.04 62.04 64.04 66.04 68.05 70.05
  72.05 74.05 76.05 78.05 80.05 82.06 84.06 86.06 88.06 90.06 92.06 94.06

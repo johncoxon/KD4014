@@ -16,21 +16,20 @@ keypoints:
 ---
 ## Python programs are plain text files.
 
-*   They have the `.py` extension to let everyone (including the operating system)
-    know it is a Python program. This is convention, not a requirement.
-*   You can write `.py` files using a text editor such as TextEdit (Mac, select Plain Text Mode) or Notepad (Windows)
+* They have the `.py` extension to let everyone (including the operating system) know it is a Python program. This is convention, not a requirement.
+* You can write `.py` files using a text editor such as TextEdit (Mac, select Plain Text Mode) or Notepad (Windows)
 
 ## Jupyter Notebooks are used for editing *and* running Python.
 
-*   [Jupyter] Notebook files have the extension `.ipynb` to distinguish them from plain-text Python programs.
-*   The [Anaconda] package manager is an automated way to install the Jupyter notebook. It also installs some extra libraries that are useful for scientific computing (e.g. Numpy, Scipy)
-*   The Jupyter Notebook server runs locally on your machine only and does not use an internet connection. The server sends messages to your web browser.
-*   So the server does the work (is the brain) and the web browser renders the notebook.
-*   Jupyter Notebooks have several useful features:
-    *   You can easily type, edit, and copy and paste blocks of code.
-    *   You can annotate your code with links, different sized text, bullets, etc.
+* [Jupyter] Notebook files have the extension `.ipynb` to distinguish them from plain-text Python programs.
+* The [Anaconda] package manager is an automated way to install the Jupyter notebook. It also installs some extra libraries that are useful for scientific computing (e.g. Numpy, Scipy)
+* The Jupyter Notebook server runs locally on your machine only and does not use an internet connection. The server sends messages to your web browser.
+* So the server does the work (is the brain) and the web browser renders the notebook.
+* Jupyter Notebooks have several useful features:
+    * You can easily type, edit, and copy and paste blocks of code.
+    * You can annotate your code with links, different sized text, bullets, etc.
         to make it more accessible to you and your collaborators.
-    *   You can display figures next to the code that produces them
+    * You can display figures next to the code that produces them
         to tell a complete story of the analysis.
 
 ![Example Jupyter Notebook](../fig/0_jupyter_notebook_example.jpg)
@@ -38,15 +37,15 @@ keypoints:
 
 > ## How It's Stored
 >
-> *   The notebook file is stored in a format called JSON.
-> *   Just like a webpage, what's saved looks different from what you see in your browser.
-> *   But this format allows Jupyter to mix source code, text, and images, all in one file.
+> * The notebook file is stored in a format called JSON.
+> * Just like a webpage, what's saved looks different from what you see in your browser.
+> * But this format allows Jupyter to mix source code, text, and images, all in one file.
 {: .callout}
 
 ## The Notebook has Command and Edit modes.
 
-*   Open a new notebook from the dropdown menu (that says 'New') in the top right corner of the file browser page.
-*   Each notebook contains one or more cells that contain code, text, or images.
+* Open a new notebook from the dropdown menu (that says 'New') in the top right corner of the file browser page.
+* Each notebook contains one or more cells that contain code, text, or images.
 
 > ## Code vs. Text
 >
@@ -56,21 +55,21 @@ keypoints:
 > a "text cell" is one that contains ordinary prose written for human beings.
 {: .callout}
 
-*   If you press "esc" and "return" alternately,
+* If you press "esc" and "return" alternately,
     the outer border of your code cell will change from gray/blue to green.
-    *   The difference in color is subtle.
-*   These are the command (gray) and edit (green) modes of your notebook.
-*   In command mode, pressing the "H" key will provide
+    * The difference in color is subtle.
+* These are the command (gray) and edit (green) modes of your notebook.
+* In command mode, pressing the "H" key will provide
     a list of all the shortcut keys.
-*   Command mode alows you to edit notebook-level features, and edit mode changes the content of cells.
-*   When in command mode (esc/gray),
-    *   The "B" key will make a new cell below the currently selected cell.
-    *   The "A" key will make one above.
-    *   The "X" key will delete the current cell.
-    *   The "Z" key will undo your last cell deletion.
-*   All actions can be done using the menus,
+* Command mode alows you to edit notebook-level features, and edit mode changes the content of cells.
+* When in command mode (esc/gray),
+    * The "B" key will make a new cell below the currently selected cell.
+    * The "A" key will make one above.
+    * The "X" key will delete the current cell.
+    * The "Z" key will undo your last cell deletion.
+* All actions can be done using the menus,
     but there are lots of keyboard shortcuts to speed things up.
-*   If you remember the "esc" and "H" shortcut, you will be able to find out all the rest.
+* If you remember the "esc" and "H" shortcut, you will be able to find out all the rest.
 
 > ## Command Vs. Edit
 >
@@ -83,34 +82,34 @@ keypoints:
 > >
 > > Command mode has a grey boarder and Edit mode has a green border.
 > > Use "esc" and "Enter" to switch between modes.
-> > You need to be in command mode (Hit "esc" if your cell is green).  Type "B" or "A".
-> > You need to be in command mode (Hit "esc" if your cell is green).  Type "X".
+> > You need to be in command mode (Hit "esc" if your cell is green). Type "B" or "A".
+> > You need to be in command mode (Hit "esc" if your cell is green). Type "X".
 > >
 > {: .solution}
 {: .challenge}
 
 ## Use the keyboard and mouse to select and edit cells.
 
-*   Pressing the "return" key turns the border green and engages edit mode,
+* Pressing the "return" key turns the border green and engages edit mode,
     which allows you to type within the cell.
-*   Because we want to be able to write many lines of code in a single cell,
+* Because we want to be able to write many lines of code in a single cell,
     pressing the "return" key when in edit mode (green) moves the cursor to the next line in the cell just like in a text editor.
-*   We need some other way to tell the Notebook we want to run what's in the cell.
-*   Pressing the "shift" and the "enter" key together will execute the contents of the cell.
-*   Notice that the "return" and "shift" keys on the
+* We need some other way to tell the Notebook we want to run what's in the cell.
+* Pressing the "shift" and the "enter" key together will execute the contents of the cell.
+* Notice that the "return" and "shift" keys on the
     right of the keyboard are right next to each other.
 
 ## The Notebook will turn Markdown into pretty-printed documentation.
 
-*   Notebooks can also render [Markdown].
-    *   A simple plain-text format for writing lists, links,
+* Notebooks can also render [Markdown].
+    * A simple plain-text format for writing lists, links,
         and other things that might go into a web page.
-    *   Equivalently, a subset of HTML that looks like what you'd send in an old-fashioned email.
-*   Turn the current cell into a Markdown cell by entering
+    * Equivalently, a subset of HTML that looks like what you'd send in an old-fashioned email.
+* Turn the current cell into a Markdown cell by entering
     the command mode (esc/gray) and press the "M" key.
-*   `In [ ]:` will disappear to show it is no longer a code cell
+* `In [ ]:` will disappear to show it is no longer a code cell
     and you will be able to write in Markdown.
-*   Turn the current cell into a Code cell
+* Turn the current cell into a Code cell
     by entering the command mode (esc/gray) and press the "Y" key.
 
 ## Markdown does most of what HTML does.
@@ -120,30 +119,30 @@ keypoints:
 <div class="row">
   <div class="col-md-6" markdown="1">
 ~~~
-*   Use asterisks
-*   to create
-*   bullet lists.
+* Use asterisks
+* to create
+* bullet lists.
 ~~~
   </div>
   <div class="col-md-6" markdown="1">
-*   Use asterisks
-*   to create
-*   bullet lists.
+* Use asterisks
+* to create
+* bullet lists.
   </div>
 </div>
 
 <div class="row">
   <div class="col-md-6" markdown="1">
 ~~~
-1.  Use numbers
-1.  to create
-1.  numbered lists.
+1. Use numbers
+1. to create
+1. numbered lists.
 ~~~
   </div>
   <div class="col-md-6" markdown="1">
-1.  Use numbers
-1.  to create
-1.  numbered lists.
+1. Use numbers
+1. to create
+1. numbered lists.
   </div>
 </div>
 
@@ -230,26 +229,26 @@ Or use [named links][data_carpentry].
 >
 > Create a nested list in a Markdown cell in a notebook that looks like this:
 >
-> 1.  Get funding.
-> 2.  Do work.
->     *   Design experiment.
->     *   Collect data.
->     *   Analyze.
-> 3.  Write up.
-> 4.  Publish.
+> 1. Get funding.
+> 2. Do work.
+>     * Design experiment.
+>     * Collect data.
+>     * Analyze.
+> 3. Write up.
+> 4. Publish.
 >
 > > ## Solution
 > >
 > > This challenge integrates both the numbered list and bullet list.
 > > Note that the bullet list is indented 2 spaces so that it is inline with the items of the numbered list.
 > > ~~~
-> > 1.  Get funding.
-> > 2.  Do work.
-> >     *   Design experiment.
-> >     *   Collect data.
-> >     *   Analyze.
-> > 3.  Write up.
-> > 4.  Publish.
+> > 1. Get funding.
+> > 2. Do work.
+> >     * Design experiment.
+> >     * Collect data.
+> >     * Analyze.
+> > 3. Write up.
+> > 4. Publish.
 > > ~~~
 > {: .solution}
 {: .challenge}
