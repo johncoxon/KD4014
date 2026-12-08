@@ -389,7 +389,7 @@ with np.printoptions(precision=2, suppress=True):
 > >  for j,time in enumerate(times):
 > >       velocity_array[i,j] = v_0 + g*time
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > {: .solution}
 >
 > For loops can be computationally inefficient. To speed up this calculation we can make use of vectorized
@@ -408,7 +408,7 @@ with np.printoptions(precision=2, suppress=True):
 > > times = np.array([np.linspace(0,100,5000)]) # times between 0 and 10s
 > > velocity_array = v_0 + g*times
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > {: .solution}
 >
 > Note that the `v_0` array in the example code above is transposed to allow
@@ -427,7 +427,7 @@ with np.printoptions(precision=2, suppress=True):
 > x = np.array([2,6,7])
 > print(math.sqrt(x))
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > > ## Solution
 > >

@@ -52,7 +52,7 @@ import math
 print('pi is', math.pi)
 print('cos(pi) is', math.cos(math.pi))
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 pi is 3.141592653589793
 cos(pi) is -1.0
@@ -77,7 +77,7 @@ just as `loadtxt` is a function that belongs to the `numpy` library.
 ~~~
 help(math)
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 Help on module math:
 
@@ -116,7 +116,7 @@ from math import cos, pi
 
 print('cos(pi) is', cos(pi))
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 cos(pi) is -1.0
 ~~~
@@ -132,7 +132,7 @@ import math as m
 
 print('cos(pi) is', m.cos(m.pi))
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 cos(pi) is -1.0
 ~~~
@@ -170,7 +170,7 @@ cos(pi) is -1.0
 > ~~~
 > bases = 'ACTTGCTTGAC'
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > 1. Which [Python standard library] module could help you?
 > 2. Which function would you select from that module? Are there alternatives?
@@ -191,7 +191,7 @@ cos(pi) is -1.0
 > > random_index = randrange(len(bases))
 > > print(bases[random_index])
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > >
 > > or more compactly:
 > >
@@ -200,7 +200,7 @@ cos(pi) is -1.0
 > >
 > > print(bases[randrange(len(bases))])
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > >
 > > Perhaps you found the `random.sample` function? It allows for slightly
 > > less typing:
@@ -210,7 +210,7 @@ cos(pi) is -1.0
 > >
 > > print(sample(bases, 1)[0])
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > >
 > > Note that this function returns a list of values. We will learn about
 > > lists in chapter 11.
@@ -235,7 +235,7 @@ cos(pi) is -1.0
 > ___ = len(bases)
 > print("random base ", bases[___], "base index", ___)
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > > ## Solution
 > >
@@ -247,7 +247,7 @@ cos(pi) is -1.0
 > > idx = random.randrange(n_bases)
 > > print("random base", bases[idx], "base index", idx)
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > >
 > {: .solution}
 {: .challenge}
@@ -281,7 +281,7 @@ cos(pi) is -1.0
 > angle = ____.degrees(____.pi / 2)
 > print(____)
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > > ## Solution
 > >
@@ -290,7 +290,7 @@ cos(pi) is -1.0
 > > angle = m.degrees(m.pi / 2)
 > > print(angle)
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > >
 > > can bewritten as
 > >
@@ -299,7 +299,7 @@ cos(pi) is -1.0
 > > angle = math.degrees(math.pi / 2)
 > > print(angle)
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > >
 > > Since you just wrote the code and are familiar with it, you might actually
 > > find the first version easier to read. But when trying to read a huge piece
@@ -352,7 +352,7 @@ cos(pi) is -1.0
 > angle = degrees(pi / 2)
 > print(angle)
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > > ## Solution
 > >
@@ -361,7 +361,7 @@ cos(pi) is -1.0
 > > angle = degrees(pi / 2)
 > > print(angle)
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > >
 > > Most likely you find this version easier to read since it's less dense.
 > > The main reason not to use this form of import is to avoid name clashes.
@@ -380,7 +380,7 @@ cos(pi) is -1.0
 > from math import log
 > log(0)
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > > ## Solution
 > >

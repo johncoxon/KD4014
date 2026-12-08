@@ -34,7 +34,7 @@ keypoints:
 pressures = [0.273, 0.275, 0.277, 0.275, 0.276]
 print('pressures:', pressures)
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 pressures: [0.273, 0.275, 0.277, 0.275, 0.276]
 ~~~
@@ -45,7 +45,7 @@ pressures: [0.273, 0.275, 0.277, 0.275, 0.276]
 ~~~
 print(len(pressures))
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 5
 ~~~
@@ -67,7 +67,7 @@ print(len(pressures))
 print('zeroth item of pressures:', pressures[0])
 print('fourth item of pressures:', pressures[4])
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 zeroth item of pressures: 0.273
 fourth item of pressures: 0.276
@@ -106,7 +106,7 @@ the index is how many steps we have to take from the start to get the item we wa
 ~~~
 pressures[0:3]
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 [0.273, 0.275, 0.277]
 ~~~
@@ -120,7 +120,7 @@ pressures[0:3]
 pressures[0] = 0.265
 print('pressures is now:', pressures)
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 pressures is now: [0.265, 0.275, 0.277, 0.275, 0.276]
 ~~~
@@ -137,7 +137,7 @@ primes.append(7)
 primes.append(9)
 print('primes has become:', primes)
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 primes is initially: [2, 3, 5]
 primes has become: [2, 3, 5, 7, 9]
@@ -161,7 +161,7 @@ print('primes has now become:', primes)
 primes.append(middle_aged_primes)
 print('primes has finally become:', primes)
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 primes is currently: [2, 3, 5, 7, 9]
 primes has now become: [2, 3, 5, 7, 9, 11, 13, 17, 19]
@@ -181,7 +181,7 @@ print('primes before removing last item:', primes)
 del primes[4]
 print('primes after removing last item:', primes)
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 primes before removing last item: [2, 3, 5, 7, 9]
 primes after removing last item: [2, 3, 5, 7]
@@ -202,14 +202,14 @@ primes after removing last item: [2, 3, 5, 7]
 ~~~
 goals = [1, 'Create lists.', 2, 'Extract items from lists.', 3, 'Modify lists.']
 ~~~
-{: .python}
+{: .language-python}
 
 ## Character strings can be indexed and sliced like lists.
 
 * The characters (individual letters, numbers, and so on) in a string are
     ordered. For example, the string 'AB' is not the same as 'BA'. Because of
     this ordering, we can treat the string as a list of characters.
-* Get characters from a character string using indexes and slices in square brackets.
+* Get characters from a string using indexes and slices in square brackets.
 * The built-in function `len` counts the number of characters in a string.
 
 ~~~
@@ -218,7 +218,7 @@ print('zeroth character:', element[0])
 print('sub-string:', element[1:4])
 print('length:', len(element))
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 zeroth character: c
 sub-string: arb
@@ -231,7 +231,7 @@ length: 6
 ~~~
 print(len(52))
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 ---------------------------------------------------------------------------
 TypeError                                 Traceback (most recent call last)
@@ -253,13 +253,13 @@ TypeError: object of type 'int' has no len()
 ~~~
 element[0] = 'C'
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 TypeError: 'str' object does not support item assignment
 ~~~
 {: .error}
 
-* Lists and character strings are both *collections*.
+* Lists and strings are both *collections*.
 
 ## Indexing beyond the end of the collection is an error.
 
@@ -271,7 +271,7 @@ TypeError: 'str' object does not support item assignment
 ~~~
 print('99th element of element is:', element[99])
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 IndexError: string index out of range
 ~~~
@@ -290,7 +290,7 @@ IndexError: string index out of range
 > values = values[____]
 > print('second time:', values)
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > ~~~
 > first time: [1, 3, 5]
@@ -308,7 +308,7 @@ IndexError: string index out of range
 > > values = values[1:]
 > > print('second time:', values)
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > {: .solution}
 {: .challenge}
 
@@ -333,7 +333,7 @@ IndexError: string index out of range
 > print('string to list:', list('tin'))
 > print('list to string:', ''.join(['g', 'o', 'l', 'd']))
 > ~~~
-> {: .python}
+> {: .language-python}
 > ~~~
 > ['t', 'i', 'n']
 > 'gold'
@@ -357,7 +357,7 @@ IndexError: string index out of range
 > element = 'helium'
 > print(element[-1])
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > 1. How does Python interpret a negative index?
 > 2. If a list or string has N elements,
@@ -387,7 +387,7 @@ IndexError: string index out of range
 > print(element[::2])
 > print(element[::-1])
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > 1. If we write a slice as `low:high:stride`, what does `stride` do?
 > 2. What expression would select all of the even-numbered items from a collection?
@@ -416,7 +416,7 @@ IndexError: string index out of range
 > print(element[0:20])
 > print(element[-1:3])
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > > ## Solution
 > > ~~~
@@ -438,7 +438,7 @@ IndexError: string index out of range
 > result = sorted(letters)
 > print('letters is', letters, 'and result is', result)
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > ~~~
 > # Program B
@@ -446,7 +446,7 @@ IndexError: string index out of range
 > result = letters.sort()
 > print('letters is', letters, 'and result is', result)
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > > ## Solution
 > > Program A prints
@@ -477,7 +477,7 @@ IndexError: string index out of range
 > new[0] = 'D'
 > print('new is', new, 'and old is', old)
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > ~~~
 > # Program B
@@ -486,7 +486,7 @@ IndexError: string index out of range
 > new[0] = 'D'
 > print('new is', new, 'and old is', old)
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > > ## Solution
 > > Program A prints
@@ -518,13 +518,13 @@ IndexError: string index out of range
 > seasons = ['Spring', 'Summer', 'Fall', 'Winter']
 > print('My favorite season is ', seasons[4])
 > ~~~
-> {: .python}
+> {: .language-python}
 > > ## Solution
 > > ~~~
 > > seasons = ['Spring', 'Summer', 'Fall', 'Winter']
 > > print('My favorite season is ', seasons[3])
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > {: .solution}
 {: .challenge}
 

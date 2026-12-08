@@ -46,13 +46,13 @@ def calc_bulk_density(mass, volume):
     assert volume > 0, "Volume is less than zero (unphysical)"
     return mass / volume
 ~~~
-{: .python}
+{: .language-python}
 
 If the assertion is `False`, the Python interpreter raises an `AssertionError` runtime exception. The source code for the expression that failed will be displayed as part of the error message. To ignore assertions in your code run the interpreter with the '-O' (optimize) switch. Assertions should contain only simple checks and never change the state of the program. For example, an assertion should never contain an assignment.
 
 ## Use docstrings to provide help.
 
-* If the first thing in a function is a character string
+* If the first thing in a function is a string
     that is not assigned to a variable,
     Python attaches it to the function as the help documentation.
 * Called a *docstring* (short for "documentation string").
@@ -63,7 +63,7 @@ def calc_bulk_density(mass, volume):
     assert volume > 0
     return mass / volume
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 Help on function calc_bulk_density in module __main__:
 
@@ -90,7 +90,7 @@ calc_bulk_density(mass, volume)
 >
 > Blank lines are allowed."""
 > ~~~
-> {: .python}
+> {: .language-python}
 {: .callout}
 
 > ## What Will Be Shown?
@@ -117,7 +117,7 @@ calc_bulk_density(mass, volume)
 >     # Report.
 >     return highest
 > ~~~
-> {: .python}
+> {: .language-python}
 {: .challenge}
 
 > ## Document This
@@ -133,7 +133,7 @@ calc_bulk_density(mass, volume)
 >     values.sort()
 >     return values[1]
 > ~~~
-> {: .python}
+> {: .language-python}
 > > ## Solution
 > >
 > > ~~~
@@ -144,7 +144,7 @@ calc_bulk_density(mass, volume)
 > >     values.sort()
 > >     return values[1]
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > {: .solution}
 {: .challenge}
 
@@ -170,7 +170,7 @@ calc_bulk_density(mass, volume)
 >
 >                 print("The angular frqency is", np.sqrt(k/mass))
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > > ## Hints
 > >
@@ -213,7 +213,7 @@ calc_bulk_density(mass, volume)
 >     print(s)
 >     i += 1
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > > ## Solution
 > >
@@ -245,7 +245,7 @@ calc_bulk_density(mass, volume)
 > >
 > > string_machine('et cetera', 10)
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > >
 > > ~~~
 > > et cetera

@@ -371,7 +371,7 @@ print(np.mean(data[:,1:], axis=0))
 >     data = ....
 >     return ....
 > ~~~
-> {: .python}
+> {: .language-python}
 > > ## Solution
 > >
 > > ~~~
@@ -381,7 +381,7 @@ print(np.mean(data[:,1:], axis=0))
 > >     data = np.loadtxt(fname=filename, delimiter=',')
 > >     return data.min()
 > > ~~~
-> {: .python}
+> {: .language-python}
 > {: .solution}
 {: .challenge}
 

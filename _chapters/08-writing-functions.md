@@ -40,7 +40,7 @@ keypoints:
 def print_greeting():
     print('Hello!')
 ~~~
-{: .python}
+{: .language-python}
 
 ## Defining a function does not run it.
 
@@ -51,7 +51,7 @@ def print_greeting():
 ~~~
 print_greeting()
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 Hello!
 ~~~
@@ -73,7 +73,7 @@ def print_date(year, month, day):
 
 print_date(1871, 3, 19)
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 1871/3/19
 ~~~
@@ -84,7 +84,7 @@ specify them in any order:
 ~~~
 print_date(month=3, day=19, year=1871)
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 1871/3/19
 ~~~
@@ -108,13 +108,13 @@ def average(values):
         return None
     return sum(values) / len(values)
 ~~~
-{: .python}
+{: .language-python}
 
 ~~~
 a = average([1, 3, 4])
 print('average of actual values:', a)
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 2.6666666666666665
 ~~~
@@ -123,7 +123,7 @@ print('average of actual values:', a)
 ~~~
 print('average of empty list:', average([]))
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 None
 ~~~
@@ -136,7 +136,7 @@ None
 result = print_date(1871, 3, 19)
 print('result of call is:', result)
 ~~~
-{: .python}
+{: .language-python}
 ~~~
 1871/3/19
 result of call is: None
@@ -158,7 +158,7 @@ result of call is: None
 >    print("But at least python tells us about them!")
 >   print("So they are usually not too hard to fix.")
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > > ## Solution
 > >
@@ -168,7 +168,7 @@ result of call is: None
 > >   print("But at least Python tells us about them!")
 > >   print("So they are usually not too hard to fix.")
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > {: .solution}
 {: .challenge}
 
@@ -182,7 +182,7 @@ result of call is: None
 >
 > print('calling', report, 22.5)
 > ~~~
-> {: .python}
+> {: .language-python}
 > > ## Solution
 > >
 > > ~~~
@@ -207,7 +207,7 @@ result of call is: None
 > result = print_date(1871, 3, 19)
 > print('result of call is:', result)
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > printed:
 > ~~~
@@ -226,7 +226,7 @@ result of call is: None
 >    joined = str(year) + '/' + str(month) + '/' + str(day)
 >    print(joined)
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > > ## Solution
 > >
@@ -250,7 +250,7 @@ result of call is: None
 >         if ____:
 >             return ____
 > ~~~
-> {: .python}
+> {: .language-python}
 > > ## Solution
 > >
 > > ~~~
@@ -259,13 +259,13 @@ result of call is: None
 > >         if v<0:
 > >             return v
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > > If an empty list is passed to this function, it returns `None`:
 > > ~~~
 > > my_list = []
 > > print(first_negative(my_list)
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > > ~~~
 > > None
 > > ~~~
@@ -286,7 +286,7 @@ result of call is: None
 > ~~~
 > print_date(day=1, month=2, year=2003)
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 > 1. What does `print_date(day=1, month=2, year=2003)` print?
 > 2. When and why is it useful to call functions this way?
@@ -326,7 +326,7 @@ result of call is: None
 >     else:
 >        print("small")
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 >
 > The simplified program  follows. What function definition will make it functional?
@@ -343,7 +343,7 @@ result of call is: None
 >     print(mass,print_egg_label(mass))
 >
 > ~~~
-> {: .python}
+> {: .language-python}
 >
 >
 > 1. Create a function definition for `print_egg_label()` that will work with the revised program above. Note, the function's return value will be significant. Sample output might be `71.23 large`.
@@ -367,7 +367,7 @@ result of call is: None
 > >     else:
 > >         return("small")
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > {: .solution}
 {: .challenge}
 
@@ -408,7 +408,7 @@ result of call is: None
 > >     perimeter_error = math.sqrt(uncertainty**2+uncertainty**2+uncertainty**2)
 > >     return perimeter, perimeter_error
 > > ~~~
-> > {: .python}
+> > {: .language-python}
 > {: .solution}
 {: .challenge}
 
