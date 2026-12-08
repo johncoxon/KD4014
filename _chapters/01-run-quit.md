@@ -5,14 +5,14 @@ exercises: 20
 questions:
 - "How can I run Python programs?"
 objectives:
-- "Launch [Jupyter] Notebook, create new notebooks, and exit."
-- "Create [Markdown] cells in a notebook."
+- "Launch Jupyter Notebook, create new notebooks, and exit."
+- "Create Markdown cells in a notebook."
 - "Create and run Python cells in a notebook."
 keypoints:
 - "Python programs are plain text files."
-- "Use [Jupyter] Notebook for editing and running Python."
+- "Use Jupyter Notebook for editing and running Python."
 - "Use the keyboard and mouse to select and edit cells."
-- "[Jupyter] Notebook will turn [Markdown] into pretty-printed text."
+- "Jupyter Notebook will turn Markdown into pretty-printed text."
 ---
 ## Python programs are plain text files
 
@@ -114,9 +114,9 @@ keypoints:
 ~~~
   </div>
   <div class="col-md-6" markdown="1">
-* Use asterisks
-* to create
-* bullet lists.
+*  Use asterisks
+*  to create
+*  bullet lists.
   </div>
 </div>
 
@@ -138,10 +138,10 @@ keypoints:
 <div class="row">
   <div class="col-md-6" markdown="1">
 ~~~
-*  You can use indents
-	*  To create sublists
-	*  of the same type
-*  Or sublists
+* You can use indents
+	* To create sublists
+	* of the same type
+* Or sublists
 	1. Of different
 	2. types
 ~~~
@@ -200,17 +200,17 @@ create new paragraphs.
 <div class="row">
   <div class="col-md-6" markdown="1">
 ~~~
-[Create links](http://software-carpentry.org) with `[...](...)`.
-Or use [named links][data_carpentry].
+[Create links](https://www.boardgamegeek.com) with `[...](...)`.
+Or use [named links][RPGGeek].
 
-[data_carpentry]: http://datacarpentry.org
+[RPGGeek]: https://www.rpggeek.com
 ~~~
   </div>
   <div class="col-md-6" markdown="1">
-[Create links](http://software-carpentry.org) with `[...](...)`.
-Or use [named links][data_carpentry].
+[Create links](https://www.boardgamegeek.com) with `[...](...)`.
+Or use [named links][RPGGeek].
 
-[data_carpentry]: http://datacarpentry.org
+[RPGGeek]: https://www.rpggeek.com
   </div>
 </div>
 
